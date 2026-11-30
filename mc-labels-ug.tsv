@@ -11,6 +11,8 @@ id	shipping_label
 100440	bulky
 100441	bulky
 100442	bulky
+100447	std
+100448	std
 100449	bulky
 100449 - Base	bulky
 100450	bulky
@@ -72,10 +74,177 @@ id	shipping_label
 100499	bulky
 100500	bulky
 100501	bulky
+100511	std
+100511 - Base	std
+100512	std
+100513	std
+100514	std
+100514 - Base	std
+100515	std
+100516	std
+100517	std
+100518	std
+100519	std
+100520	std
+100521	std
+100522	std
+100522 - Base	std
+100523	std
+100523 - Base	std
+100524	std
+100525	std
+100526	std
 100527	bulky
 100527 - Base	bulky
 100528	bulky
 100529	bulky
+100530	std
+100530 - Base	std
+100531	std
+100532	std
+100533	std
+100534	std
+100535	std
+100536	std
+100536 - Base	std
+100537	std
+100538	std
+100539	std
+100540	std
+100541	std
+100541 - Base	std
+100542	std
+100543	std
+100544	std
+100545	std
+100546	std
+100547	std
+100548	std
+100549	std
+100549 - Base	std
+100550	std
+100551	std
+100552	std
+100553	std
+100553 - Base	std
+100554	std
+100555	std
+100556	std
+100557	std
+100557 - Base	std
+100558	std
+100559	std
+100560	std
+100561	std
+100562	std
+100563	std
+100563 - Base	std
+100564	std
+100565	std
+100566	std
+100567	std
+100567 - Base	std
+100568	std
+100569	std
+100570	std
+100574	std
+100574 - Base	std
+100575	std
+100576	std
+100577	std
+100578	std
+100579	std
+100580	std
+100581	std
+100582	std
+100582 - Base	std
+100583	std
+100584	std
+100585	std
+100585 - Base	std
+100586	std
+100587	std
+100587 - Base	std
+100588	std
+100588 - Base	std
+100589	std
+100589 - Base	std
+100590	std
+100591	std
+100592	std
+100593	std
+100594	std
+100595	std
+100596	std
+100597	std
+100598	std
+100599	std
+100600	std
+100601	std
+100601 - Base	std
+100602	std
+100603	std
+100604	std
+100605	std
+100605 - Base	std
+100606	std
+100606 - Base	std
+100607	std
+100607 - Base	std
+100608	std
+100608 - Base	std
+100609	std
+100609 - Base	std
+100610	std
+100611	std
+100612	std
+100613	std
+100613 - Base	std
+100614	std
+100615	std
+100616	std
+100617	std
+100617 - Base	std
+100618	std
+100618 - Base	std
+100619	std
+100620	std
+100621	std
+100622	std
+100623	std
+100623 - Base	std
+100624	std
+100625	std
+100626	std
+100627	std
+100627 - Base	std
+100628	std
+100629	std
+100630	std
+100631	std
+100632	std
+100632 - Base	std
+100633	std
+100633 - Base	std
+100634	std
+100634 - Base	std
+100635	std
+100636	std
+100637	std
+100638	std
+100639	std
+100640	std
+100640 - Base	std
+100641	std
+100641 - Base	std
+100642	std
+100642 - Base	std
+100643	std
+100644	std
+100644 - Base	std
+100645	std
+100646	std
+100646 - Base	std
 100647	bulky
 100648	bulky
 100649	bulky
@@ -86,21 +255,200 @@ id	shipping_label
 100654	bulky
 100655	bulky
 100656	bulky
+100657	std
+100658	std
+100659	std
+100660	std
+100660 - Base	std
+100661	std
+100662	std
+100663	std
+100664	std
+100665	std
+100666	std
+100667	std
+100668	std
+100669	std
+100670	std
+100671	std
 100672	bulky
 100673	bulky
+100674	std
+100674 - Base	std
+100675	std
+100675 - Base	std
+100676	std
+100677	std
+100678	std
+100679	std
+100679 - Base	std
+100680	std
+100681	std
+100682	std
+100682 - Base	std
+100683	std
+100683 - Base	std
+100684	std
+100685	std
+100685 - Base	std
+100686	std
+100686 - Base	std
+100687	std
+100687 - Base	std
+100688	std
+100689	std
+100690	std
+100690 - Base	std
+100691	std
+100692	std
+100692 - Base	std
+100693	std
+100693 - Base	std
+100694	std
+100694 - Base	std
+100695	std
+100695 - Base	std
+100696	std
+100696 - Base	std
+100697	std
+100698	std
+100698 - Base	std
+100699	std
+100700	std
+100701	std
+100702	std
+100703	std
+100704	std
+100705	std
+100706	std
+100706 - Base	std
+100707	std
+100708	std
+100708 - Base	std
+100709	std
+100710	std
+100710 - Base	std
+100711	std
+100712	std
+100713	std
+100714	std
+100714 - Base	std
+100715	std
+100716	std
+100717	std
+100718	std
+100718 - Base	std
+100719	std
+100719 - Base	std
+100720	std
+100721	std
+100721 - Base	std
+100722	std
+100723	std
+100724	std
+100724 - Base	std
+100725	std
+100726	std
+100727	std
+100728	std
+100728 - Base	std
+100729	std
+100730	std
+100731	std
+100732	std
+100733	std
+100734	std
+100735	std
+100736	std
+100737	std
+100738	std
+100739	std
+100740	std
+100741	std
+100742	std
+100743	std
+100744	std
+100745	std
+100746	std
+100747	std
+100748	std
+100749	std
+100750	std
+100751	std
+100752	std
+100753	std
+100754	std
+100755	std
+100756	std
+100757	std
+100758	std
+100759	std
+100759 - Base	std
+100760	std
+100761	std
+100765	std
+100765 - Base	std
+100766	std
+100767	std
+100768	std
+100769	std
+100770	std
+100771	std
+100784	std
+100784 - Base	std
+100785	std
+100786	std
+100787	std
+100788	std
 100789	bulky
 100789 - Base	bulky
+100790	std
 100791	bulky
 100792	bulky
 100793	bulky
 100794	bulky
 100795	bulky
+100796	std
+100797	std
+100798	std
+100799	std
+100799 - Base	std
+100800	std
+100801	std
+100802	std
+100802 - Base	std
+100803	std
+100804	std
+100805	std
+100806	std
+100807	std
+100808	std
+100809	std
+100809 - Base	std
+100810	std
+100811	std
+100812	std
+100813	std
+100814	std
+100815	std
+100816	std
 100817	bulky
 100817 - Base	bulky
 100818	bulky
 100818 - Base	bulky
 100819	bulky
 100819 - Base	bulky
+100820	std
+100821	std
+100821 - Base	std
+100822	std
+100823	std
+100824	std
+100825	std
+100825 - Base	std
+100826	std
+100827	std
+100828	std
 100829	bulky
 100829 - Base	bulky
 100832	bulky
@@ -108,6 +456,19 @@ id	shipping_label
 100833	bulky
 100834	bulky
 100835	bulky
+100836	std
+100836 - Base	std
+100837	std
+100838	std
+100839	std
+100840	std
+100840 - Base	std
+100841	std
+100842	std
+100843	std
+100843 - Base	std
+100844	std
+100845	std
 100849	bulky
 100849 - Base	bulky
 100850	bulky
@@ -127,9 +488,18 @@ id	shipping_label
 100862	bulky
 100863	bulky
 100864	bulky
+100865	std
+100865 - Base	std
+100866	std
+100867	std
+100868	std
 100869	bulky
 100869 - Base	bulky
 100870	bulky
+100871	std
+100871 - Base	std
+100872	std
+100873	std
 100874	bulky
 100874 - Base	bulky
 100875	bulky
@@ -137,6 +507,28 @@ id	shipping_label
 100877	bulky
 100878	bulky
 100879	bulky
+100880	std
+100880 - Base	std
+100881	std
+100882	std
+100883	std
+100884	std
+100884 - Base	std
+100885	std
+100886	std
+100887	std
+100888	std
+100888 - Base	std
+100889	std
+100890	std
+100891	std
+100891 - Base	std
+100892	std
+100893	std
+100894	std
+100895	std
+100896	std
+100897	std
 100902	bulky
 100902 - Base	bulky
 100903	bulky
@@ -153,17 +545,99 @@ id	shipping_label
 100912 - Base	bulky
 100913	bulky
 100914	bulky
+100915	std
+100916	std
+100917	std
+100918	std
+100919	std
+100920	std
+100920 - Base	std
+100921	std
+100922	std
+100923	std
+100924	std
+100925	std
+100926	std
+100927	std
+100928	std
+100929	std
+100930	std
+100931	std
+100932	std
+100932 - Base	std
+100933	std
+100934	std
+100935	std
+100936	std
+100936 - Base	std
+100937	std
+100938	std
+100939	std
+100940	std
+100941	std
+100942	std
+100943	std
 100944	bulky
 100944 - Base	bulky
 100945	bulky
 100946	bulky
 100947	bulky
+100948	std
+100948 - Base	std
+100949	std
+100950	std
+100954	std
+100954 - Base	std
+100955	std
+100956	std
+100957	std
+100957 - Base	std
+100958	std
+100959	std
 100960	bulky
 100960 - Base	bulky
 100961	bulky
 100962	bulky
 100962 - Base	bulky
 100963	bulky
+100964	std
+100964 - Base	std
+100965	std
+100966	std
+100966 - Base	std
+100967	std
+100971	std
+100971 - Base	std
+100972	std
+100973	std
+100974	std
+100974 - Base	std
+100975	std
+100976	std
+100977	std
+100978	std
+100978 - Base	std
+100979	std
+100980	std
+100981	std
+100982	std
+100983	std
+100984	std
+100985	std
+100986	std
+100987	std
+100988	std
+100989	std
+100990	std
+100990 - Base	std
+100991	std
+100992	std
+100992 - Base	std
+100993	std
+100994	std
+100995	std
+100995 - Base	std
+100996	std
 100997	bulky
 100997 - Base	bulky
 100998	bulky
@@ -179,14 +653,18 @@ id	shipping_label
 101015	bulky
 101017	bulky
 101017 - Base	bulky
+101018	std
+101018 - Base	std
 101019	bulky
 101019 - Base	bulky
 101020	bulky
 101020 - Base	bulky
 101021	bulky
 101022	bulky
+101023	std
 101024	bulky
 101024 - Base	bulky
+101026	std
 101027	bulky
 101027 - Base	bulky
 101029	bulky
@@ -299,6 +777,8 @@ id	shipping_label
 101119	bulky
 101120	bulky
 101121	bulky
+101122	std
+101122 - Base	std
 101123	bulky
 101123 - Base	bulky
 101124	bulky
@@ -312,8 +792,113 @@ id	shipping_label
 101129 - Base	bulky
 101130	bulky
 101131	bulky
+101141	std
+101141 - Base	std
+101142	std
+101143	std
+101144	std
+101145	std
+101145 - Base	std
+101146	std
+101147	std
+101148	std
+101149	std
+101149 - Base	std
+101150	std
+101151	std
+101152	std
+101153	std
+101153 - Base	std
+101154	std
+101155	std
+101156	std
+101157	std
+101158	std
+101159	std
+101160	std
+101161	std
+101161 - Base	std
+101162	std
+101163	std
+101164	std
+101165	std
+101166	std
+101167	std
+101167 - Base	std
+101168	std
+101169	std
+101170	std
+101171	std
+101172	std
+101173	std
+101174	std
+101175	std
+101175 - Base	std
+101176	std
+101177	std
+101178	std
+101179	std
+101180	std
+101181	std
+101182	std
+101183	std
+101183 - Base	std
+101184	std
+101185	std
+101186	std
+101187	std
+101188	std
+101189	std
+101190	std
+101191	std
+101191 - Base	std
+101192	std
+101193	std
+101194	std
+101195	std
+101196	std
+101197	std
+101198	std
+101199	std
+101199 - Base	std
+101200	std
+101201	std
+101202	std
+101203	std
+101203 - Base	std
+101204	std
+101205	std
+101206	std
+101207	std
+101207 - Base	std
+101208	std
+101209	std
+101210	std
+101210 - Base	std
+101211	std
+101212	std
+101213	std
+101224	std
+101224 - Base	std
+101225	std
+101226	std
+101227	std
+101228	std
+101229	std
+101240	std
+101240 - Base	std
+101241	std
+101242	std
+101243	std
+101250	std
+101250 - Base	std
+101251	std
 101252	bulky
 101253	bulky
+101254	std
+101255	std
+101256	std
+101256 - Base	std
 101263	bulky
 101264	bulky
 101265	bulky
@@ -329,6 +914,10 @@ id	shipping_label
 101275	bulky
 101276	bulky
 101277	bulky
+101278	std
+101279	std
+101280	std
+101281	std
 101398	bulky
 101398 - Base	bulky
 101399	bulky
@@ -348,8 +937,295 @@ id	shipping_label
 101411	bulky
 101411 - Base	bulky
 101412	bulky
+101413	std
+101413 - Base	std
+101414	std
+101415	std
+101416	std
 101417	bulky
 101418	bulky
+101419	std
+101420	std
+101421	std
+101422	std
+101423	std
+101424	std
+101425	std
+101425 - Base	std
+101426	std
+101427	std
+101428	std
+101428 - Base	std
+101429	std
+101430	std
+101431	std
+101432	std
+101432 - Base	std
+101433	std
+101434	std
+101435	std
+101436	std
+101436 - Base	std
+101437	std
+101438	std
+101439	std
+101440	std
+101440 - Base	std
+101441	std
+101442	std
+101443	std
+101444	std
+101444 - Base	std
+101445	std
+101446	std
+101447	std
+101448	std
+101449	std
+101450	std
+101451	std
+101451 - Base	std
+101452	std
+101453	std
+101454	std
+101455	std
+101455 - Base	std
+101456	std
+101457	std
+101458	std
+101459	std
+101459 - Base	std
+101460	std
+101461	std
+101462	std
+101463	std
+101463 - Base	std
+101464	std
+101465	std
+101466	std
+101467	std
+101467 - Base	std
+101468	std
+101469	std
+101470	std
+101471	std
+101471 - Base	std
+101472	std
+101473	std
+101474	std
+101475	std
+101475 - Base	std
+101476	std
+101477	std
+101478	std
+101479	std
+101479 - Base	std
+101480	std
+101481	std
+101482	std
+101483	std
+101483 - Base	std
+101484	std
+101485	std
+101486	std
+101487	std
+101488	std
+101488 - Base	std
+101489	std
+101490	std
+101491	std
+101492	std
+101492 - Base	std
+101493	std
+101494	std
+101495	std
+101496	std
+101497	std
+101497 - Base	std
+101498	std
+101499	std
+101500	std
+101501	std
+101501 - Base	std
+101502	std
+101503	std
+101504	std
+101505	std
+101506	std
+101507	std
+101508	std
+101509	std
+101509 - Base	std
+101510	std
+101511	std
+101512	std
+101512 - Base	std
+101513	std
+101514	std
+101515	std
+101515 - Base	std
+101516	std
+101517	std
+101518	std
+101519	std
+101520	std
+101521	std
+101521 - Base	std
+101522	std
+101523	std
+101524	std
+101525	std
+101526	std
+101527	std
+101528	std
+101529	std
+101529 - Base	std
+101530	std
+101531	std
+101532	std
+101533	std
+101534	std
+101535	std
+101536	std
+101537	std
+101538	std
+101539	std
+101540	std
+101541	std
+101541 - Base	std
+101542	std
+101543	std
+101544	std
+101544 - Base	std
+101545	std
+101546	std
+101547	std
+101548	std
+101549	std
+101550	std
+101551	std
+101552	std
+101552 - Base	std
+101553	std
+101554	std
+101555	std
+101555 - Base	std
+101556	std
+101557	std
+101557 - Base	std
+101558	std
+101559	std
+101560	std
+101560 - Base	std
+101561	std
+101562	std
+101563	std
+101564	std
+101564 - Base	std
+101565	std
+101566	std
+101568	std
+101568 - Base	std
+101569	std
+101570	std
+101615	std
+101616	std
+101617	std
+101618	std
+101619	std
+101620	std
+101621	std
+101622	std
+101623	std
+101626	std
+101627	std
+101628	std
+101629	std
+101630	std
+101631	std
+101632	std
+101633	std
+101634	std
+101635	std
+101636	std
+101637	std
+101638	std
+101639	std
+101640	std
+101641	std
+101642	std
+101643	std
+101644	std
+101645	std
+101646	std
+101647	std
+101648	std
+101649	std
+101650	std
+101651	std
+101652	std
+101653	std
+101654	std
+101655	std
+101656	std
+101657	std
+101658	std
+101659	std
+101660	std
+101661	std
+101662	std
+101663	std
+101664	std
+101665	std
+101666	std
+101667	std
+101668	std
+101669	std
+101670	std
+101671	std
+101672	std
+101673	std
+101674	std
+101675	std
+101676	std
+101677	std
+101678	std
+101679	std
+101680	std
+101681	std
+101682	std
+101683	std
+101684	std
+101685	std
+101686	std
+101687	std
+101688	std
+101689	std
+101690	std
+101691	std
+101692	std
+101693	std
+101694	std
+101695	std
+101696	std
+101697	std
+101698	std
+101699	std
+101700	std
+101701	std
+101702	std
+101703	std
+101704	std
+101705	std
+101706	std
+101707	std
+101707 - Base	std
+101708	std
+101709	std
+101710	std
+101711	std
+101712	std
+101713	std
+101714	std
 101718	shoe
 101745	bulky
 101745 - Base	bulky
@@ -386,6 +1262,41 @@ id	shipping_label
 101785 - Base	bulky
 101786	bulky
 101787	bulky
+101788	std
+101788 - Base	std
+101789	std
+101790	std
+101791	std
+101792	std
+101792 - Base	std
+101793	std
+101794	std
+101795	std
+101796	std
+101796 - Base	std
+101797	std
+101798	std
+101799	std
+101800	std
+101800 - Base	std
+101801	std
+101802	std
+101803	std
+101804	std
+101804 - Base	std
+101805	std
+101806	std
+101807	std
+101808	std
+101808 - Base	std
+101809	std
+101810	std
+101811	std
+101820	std
+101821	std
+101822	std
+101823	std
+101824	std
 101825	bulky
 101825 - Base	bulky
 101826	bulky
@@ -443,22 +1354,126 @@ id	shipping_label
 101866	bulky
 101940	bulky
 101940 - Base	bulky
+101947	std
+101948	std
+101949	std
+101950	std
+101950 - Base	std
+101951	std
+101952	std
+101953	std
+101954	std
+101955	std
+101956	std
+101957	std
+101958	std
+101959	std
+101960	std
+101961	std
+101962	std
+101963	std
+101964	std
+101965	std
+101965 - Base	std
+101966	std
+101967	std
+101968	std
+101969	std
+101975	std
+101975 - Base	std
+101976	std
+101977	std
 101978	bulky
 101979	bulky
 101980	bulky
+101983	std
+101987	std
+101988	std
+101990	std
+101991	std
+101992	std
+101993	std
+101994	std
+101995	std
+101996	std
+101996 - Base	std
+101997	std
+101998	std
+101999	std
+101999 - Base	std
+102000	std
+102001	std
+102002	std
+102002 - Base	std
+102003	std
+102004	std
+102005	std
+102010	std
+102010 - Base	std
+102011	std
+102016	std
+102016 - Base	std
+102017	std
+102018	std
+102019	std
+102020	std
+102021	std
+102022	std
+102023	std
+102024	std
+102025	std
+102036	std
+102036 - Base	std
+102037	std
+102038	std
+102039	std
+102040	std
+102051	std
+102052	std
+102053	std
+102054	std
+102055	std
 102056	bulky
 102096	bulky
 102102	bulky
 102102 - Base	bulky
 102105	bulky
 102105 - Base	bulky
+102112	std
 102113	bulky
 102113 - Base	bulky
+102114	std
+102115	std
+102116	std
+102117	std
+102118	std
+102130	std
 102132	bulky
 102132 - Base	bulky
 102135	bulky
 102135 - Base	bulky
 102136	bulky
+102137	std
+102137 - Base	std
+102139	std
+102139 - Base	std
+102140	std
+102141	std
+102141 - Base	std
+102142	std
+102142 - Base	std
+102143	std
+102143 - Base	std
+102144	std
+102144 - Base	std
+102145	std
+102146	std
+102147	std
+102148	std
+102149	std
+102151	std
+102151 - Base	std
+102155	std
 102159	shoe
 102160	shoe
 102161	shoe
@@ -469,14 +1484,101 @@ id	shipping_label
 102165	shoe
 102166	shoe
 102167	shoe
+102168	std
+102169	std
+102169 - Base	std
+102170	std
+102171	std
+102172	std
+102172 - Base	std
+102173	std
+102174	std
+102174 - Base	std
+102175	std
+102176	std
+102176 - Base	std
+102178	std
+102178 - Base	std
+102179	std
+102180	std
+102181	std
+16383	std
+16383 - Base	std
+190107671415	std
+190107671415 - Base	std
+190107671477	std
+190107671477 - Base	std
+190107672092	std
+190107672092 - Base	std
+190107674812	std
+190107674812 - Base	std
+190107674829	std
+190107674850	std
+190107674850 - Base	std
+190107674867	std
+190450762129	std
+190450762136	std
+190450762136 - Base	std
+190450762150	std
+190450762167	std
+190450762167 - Base	std
+190450762181	std
+190450762198	std
+190450762198 - Base	std
+190450762211	std
+190450762228	std
+190450762228 - Base	std
+190450762297	std
+190450762297 - Base	std
+190450762327	std
+190450762327 - Base	std
+190450762402	std
+190450762419	std
+190450762419 - Base	std
+190450762433	std
+190450762440	std
+190450762440 - Base	std
+192361510974	std
+192361510974 - Base	std
+192361511032	std
+192361511063	std
+193177414043	std
+193177414050	std
+193177414050 - Base	std
+193177414074	std
+193177414081	std
+193177414081 - Base	std
+193177636674	std
+193392652350	std
+193392652459	std
+193392652664	std
+193392652756	std
 196244554024	bulky
+196573056343	std
+196573056367	std
+197065799137	std
+197065799137 - Base	std
+197183207347	std
+197737000004	std
+197737000004 - Base	std
 197737020965	bulky
 197737020965 - Base	bulky
 197737020972	bulky
 197737020989	bulky
 197737020996	bulky
+197737171216	std
+197737264475	std
+197737264758	std
+197737264758 - Base	std
+197737264765	std
+197737265014	std
+197737265373	std
+197737265458	std
+197737265458 - Base	std
 197737266752	bulky
 197737266769	bulky
+197804375332	std
+197804375332 - Base	std
 197804557899	shoe
 197804558032	shoe
 197804558070	shoe
@@ -504,6 +1606,14 @@ id	shipping_label
 197804560837	shoe
 197804561001	shoe
 197804561209	shoe
+197804582655	std
+197804582686	std
+197804584673	std
+197804584802	std
+197804608072	std
+197804608157	std
+197804608157 - Base	std
+197804608478	std
 198266363776	shoe
 198266363776 - Base	shoe
 198266363851	shoe
@@ -512,6 +1622,36 @@ id	shipping_label
 198266364087	shoe
 198266364247	shoe
 198266364292	shoe
+198266605708	std
+198266605722	std
+198266605784	std
+198266636832	std
+198266637112	std
+198266637587	std
+198266637754	std
+198266650449	std
+198266650746	std
+198266650814	std
+198266651439	std
+198266651620	std
+198266655239	std
+198266655239 - Base	std
+198266655291	std
+198268448624	std
+198268448679	std
+198268448846	std
+198268448846 - Base	std
+198268457572	std
+198268464884	std
+198268465102	std
+198268465133	std
+198268465157	std
+198268465225	std
+198268465461	std
+198268465614	std
+198268465614 - Base	std
+198268465843	std
+198268465911	std
 198268674238	shoe
 198268674238 - Base	shoe
 198268674429	shoe
@@ -521,6 +1661,20 @@ id	shipping_label
 198268674924	shoe
 198268674993	shoe
 198268675174	shoe
+198268802709	std
+198268802761	std
+198268802945	std
+198268803188	std
+198268803188 - Base	std
+198268838494	std
+198268838623	std
+198268838623 - Base	std
+198268838692	std
+198268839040	std
+198268839224	std
+198268841944	std
+198268842224	std
+198268842224 - Base	std
 198270114074	shoe
 198270114074 - Base	shoe
 198270114425	shoe
@@ -529,6 +1683,16 @@ id	shipping_label
 198270114876	shoe
 198270115095	shoe
 198270115286	shoe
+198270193765	std
+198270193901	std
+198270193963	std
+198270193963 - Base	std
+198270194236	std
+198270210400	std
+198270461666	std
+198270461895	std
+198270462212	std
+198270462427	std
 198270552401	shoe
 198270552463	shoe
 198270552722	shoe
@@ -536,30 +1700,286 @@ id	shipping_label
 198270553064	shoe
 198270553323	shoe
 198270553637	shoe
+198270727076	std
+198270727465	std
+198270727816	std
+198270728769	std
+198270858855	std
+198270858855 - Base	std
+24597	std
+24597 - Base	std
+39213	std
+47713	std
+47714	std
+48668	std
+48668 - Base	std
+52772	std
+54101	std
+54101 - Base	std
+54137	std
+54958	std
+54958 - Base	std
+55134	std
+55571	std
 56711	bulky
 56711 - Base	bulky
+56849	std
+56849 - Base	std
+59455	std
+59455 - Base	std
+60257	std
+60257 - Base	std
+605284108079	std
+605284108079 - Base	std
+61015	std
+63192	std
+63192 - Base	std
+637609205149	std
+637609205149 - Base	std
+637609205156	std
+637609205163	std
+637609205170	std
+64807	std
+64807 - Base	std
+64968	std
+64968 - Base	std
+65294	std
+65294 - Base	std
 65311	bulky
 65311 - Base	bulky
+66089	std
+66089 - Base	std
+66112	std
+661787868216	std
+661787868612	std
+661787868612 - Base	std
+661787881543	std
+661787881543 - Base	std
+661787881727	std
+661787893775	std
+661787904877	std
+661787928675	std
+661787928798	std
+661787945580	std
+661787945597	std
+661787945603	std
+661787945603 - Base	std
+661787946549	std
+661787947102	std
+66534	std
+66535	std
+66536	std
+66943	std
+66943 - Base	std
+67809	std
+67809 - Base	std
+678506716642	std
+678506716659	std
+678506716666	std
+678506716673	std
+678506716680	std
+678506716680 - Base	std
+678506721646	std
+678506721653	std
+678506721660	std
+678506721677	std
+678506721684	std
+678506721684 - Base	std
+678506721943	std
+678506721950	std
+678506721967	std
+678506721974	std
+678506721981	std
+678506721998	std
+678506721998 - Base	std
+678506722148	std
+678506722155	std
+678506722162	std
+678506722179	std
+678506722186	std
+678506722186 - Base	std
+67974	std
+67974 - Base	std
+67976	std
+67978	std
+67980	std
+68306	std
+68535	std
+68901	std
+68901 - Base	std
+69357	std
+69426	std
+69426 - Base	std
+69867	std
+69867 - Base	std
+69906	std
+69915	std
+69915 - Base	std
+70129	std
+70130	std
+70131	std
+70168	std
+70168 - Base	std
+70169	std
+70192	std
+70192 - Base	std
+70228	std
+70228 - Base	std
+70264	std
+70264 - Base	std
+70265	std
+70266	std
+70266 - Base	std
+70294	std
+70294 - Base	std
+70786	std
+70786 - Base	std
+70788	std
+71035	std
+71035 - Base	std
+71064	std
+71064 - Base	std
+71065	std
+71068	std
+71068 - Base	std
+71069	std
+71071	std
+71071 - Base	std
+71120	std
+71340	std
+71340 - Base	std
+716736731285	std
+716736731773	std
+716736731773 - Base	std
+71703	std
+71703 - Base	std
+71749	std
+71749 - Base	std
+71823	std
+71823 - Base	std
+71968	std
+71968 - Base	std
+72148	std
+72148 - Base	std
+72149	std
+72155	std
+72156	std
+72175	std
+72175 - Base	std
+72744	std
 72833	shoe
 72834	shoe
+72906	std
+72906 - Base	std
+72936	std
+72936 - Base	std
+72943	std
+72943 - Base	std
+72944	std
 73073	bulky
 73073 - Base	bulky
 73102	bulky
+73205	std
+73205 - Base	std
 73392	bulky
 73392 - Base	bulky
+73515	std
+73515 - Base	std
+73680	std
+73680 - Base	std
+73891	std
+73891 - Base	std
 74277	bulky
 74277 - Base	bulky
+74312	std
+74312 - Base	std
+74319	std
+74324	std
+74373	std
+74373 - Base	std
+74374	std
+74380	std
+74380 - Base	std
+74381	std
+74441	std
+74652	std
+74736	std
+74736 - Base	std
+74740	std
+74740 - Base	std
+74807	std
+74868	std
 74891	shoe
 74891 - Base	shoe
 74895	shoe
+75098	std
+75098 - Base	std
+75101	std
+75101 - Base	std
+75110	std
+75110 - Base	std
+75165	std
+75165 - Base	std
+75195	std
+75195 - Base	std
+75286	std
+75286 - Base	std
+75287	std
+75300	std
+75300 - Base	std
+75303	std
+75303 - Base	std
+75304	std
+75327	std
+75327 - Base	std
+75331	std
+75346	std
+75346 - Base	std
+75362	std
+75362 - Base	std
+75383	std
+75383 - Base	std
+75468	std
+75468 - Base	std
+75469	std
+75551	std
+75552	std
+75569	std
+75569 - Base	std
+75575	std
+75575 - Base	std
+75579	std
+75579 - Base	std
+75629	std
+75629 - Base	std
+75654	std
+75654 - Base	std
+75681	std
+75681 - Base	std
+75686	std
+75686 - Base	std
+75688	std
 75722	shoe
 75722 - Base	shoe
 75723	shoe
 75750	shoe
 75750 - Base	shoe
+75812	std
+75812 - Base	std
 75830	shoe
 75830 - Base	shoe
 75833	shoe
+75837	std
+75837 - Base	std
+75876	std
+75988	std
+76097	std
+76097 - Base	std
+76121	std
+76122	std
+76124	std
+76124 - Base	std
+76125	std
 7630680893239	bulky
 7630680893239 - Base	bulky
 7630680893246	bulky
@@ -600,16 +2020,99 @@ id	shipping_label
 7630680894533	bulky
 7630680894540	bulky
 7630680894557	bulky
+76382	std
+76382 - Base	std
+76402	std
+76402 - Base	std
+76431	std
+76431 - Base	std
+76447	std
+76447 - Base	std
+76449	std
+76449 - Base	std
+764606775754	std
+764606775822	std
+764606775822 - Base	std
+764606775846	std
+764606775860	std
+764606775877	std
+764606792348	std
+764606792348 - Base	std
+764606792362	std
+764606792386	std
+764606794915	std
+764606794939	std
+764606794946	std
+764606794984	std
+764606795004	std
+764606812114	std
+764606812114 - Base	std
+764606812138	std
+764606812152	std
+764606812169	std
+764606812398	std
+764606812404	std
+764606812411	std
+764606812428	std
+764606812435	std
+764606812442	std
+764606812657	std
+764606812657 - Base	std
+76526	std
+76698	std
+76698 - Base	std
+76702	std
+76702 - Base	std
+76741	std
+76741 - Base	std
+76742	std
+76742 - Base	std
+76817	std
+76817 - Base	std
+76866	std
+76867	std
+76868	std
+77070	std
+77070 - Base	std
+77098	std
 77197	bulky
 77197 - Base	bulky
 77242	bulky
 77242 - Base	bulky
+77252	std
+77252 - Base	std
+77268	std
+77268 - Base	std
 77325	shoe
 77325 - Base	shoe
 77327	shoe
 77328	shoe
 77497	bulky
 77497 - Base	bulky
+77554	std
+77554 - Base	std
+77576	std
+77576 - Base	std
+77577	std
+77586	std
+77586 - Base	std
+77589	std
+77611	std
+77611 - Base	std
+77621	std
+77621 - Base	std
+77624	std
+77624 - Base	std
+77790	std
+77790 - Base	std
+77803	std
+77803 - Base	std
+77804	std
+77805	std
+77814	std
+77822	std
+77841	std
+77865	std
 77978	shoe
 77978 - Base	shoe
 77980	shoe
@@ -621,18 +2124,117 @@ id	shipping_label
 77989	shoe
 77990	shoe
 77991	shoe
+78018	std
+78023	std
+78023 - Base	std
+78043	std
+78043 - Base	std
+78044	std
+78046	std
+78066	std
+78066 - Base	std
 78072	bulky
 78072 - Base	bulky
+78101	std
+78103	std
+78104	std
+78104 - Base	std
+78107	std
+78136	std
+78136 - Base	std
 78158	shoe
 78158 - Base	shoe
+78172	std
+78174	std
+78175	std
+78179	std
+78182	std
+78185	std
+78185 - Base	std
+78186	std
+78188	std
+78190	std
+78190 - Base	std
+78240	std
+78240 - Base	std
+78248	std
+78248 - Base	std
+78249	std
+78278	std
+78278 - Base	std
+78311	std
+78311 - Base	std
+78312	std
+78313	std
 78353	bulky
 78354	bulky
 78354 - Base	bulky
+78373	std
+78373 - Base	std
+78382	std
+78382 - Base	std
+78383	std
+78384	std
 78414	shoe
 78417	shoe
+78419	std
+78422	std
+78422 - Base	std
+78450	std
+78458	std
+78458 - Base	std
+78478	std
+78478 - Base	std
+78489	std
+78489 - Base	std
+78491	std
+78491 - Base	std
+78495	std
+78495 - Base	std
 78518	bulky
 78518 - Base	bulky
+78563	std
+78563 - Base	std
+78570	std
+78570 - Base	std
+78599	std
+78599 - Base	std
+78637	std
+78645	std
+78645 - Base	std
+78655	std
+78655 - Base	std
+78679	std
+78679 - Base	std
+78680	std
+78680 - Base	std
+78681	std
+78694	std
 78716	shoe
+78730	std
+78742	std
+78743	std
+78745	std
+78767	std
+78767 - Base	std
+78772	std
+78777	std
+78777 - Base	std
+78778	std
+78783	std
+78783 - Base	std
+78784	std
+78786	std
+78786 - Base	std
+78792	std
+78792 - Base	std
+78812	std
+78812 - Base	std
+78813	std
+78819	std
+78819 - Base	std
+78831	std
+78831 - Base	std
 78845	bulky
 78845 - Base	bulky
 78858	shoe
@@ -643,16 +2245,154 @@ id	shipping_label
 78889	shoe
 78890	shoe
 78892	shoe
+78901	std
+78901 - Base	std
+78925	std
+78925 - Base	std
+78938	std
+78938 - Base	std
+78940	std
+78940 - Base	std
+78941	std
+78942	std
+78942 - Base	std
+78946	std
+78946 - Base	std
+78947	std
+78947 - Base	std
+78960	std
+78960 - Base	std
+78966	std
+78966 - Base	std
+78968	std
+78970	std
+78970 - Base	std
+78987	std
+78987 - Base	std
+78988	std
+78989	std
+78995	std
+78995 - Base	std
+78997	std
 78998	bulky
 78998 - Base	bulky
+79010	std
+79010 - Base	std
+79021	std
+79043	std
+79044	std
+79050	std
+79050 - Base	std
+79057	std
+79057 - Base	std
+79061	std
+79061 - Base	std
+79062	std
+79069	std
+79090	std
+79090 - Base	std
+79092	std
+79092 - Base	std
+79096	std
+79098	std
+79099	std
+79100	std
+79101	std
+79107	std
+79107 - Base	std
+79111	std
+79111 - Base	std
+79114	std
+79114 - Base	std
+79120	std
+79120 - Base	std
+79121	std
 79124	bulky
 79124 - Base	bulky
 79127	bulky
 79127 - Base	bulky
 79131	bulky
 79131 - Base	bulky
+79145	std
+79145 - Base	std
+79146	std
+79153	std
+79155	std
+79155 - Base	std
+79176	std
+79176 - Base	std
+79181	std
+79181 - Base	std
+79183	std
+79185	std
+79188	std
+79189	std
+79191	std
+79191 - Base	std
+79192	std
+79195	std
+79195 - Base	std
+79196	std
+79198	std
+79203	std
+79207	std
+79207 - Base	std
+79208	std
+79209	std
+79216	std
+79216 - Base	std
+79218	std
+79218 - Base	std
+79222	std
+79222 - Base	std
+79223	std
+79224	std
+79242	std
+79242 - Base	std
+79245	std
+79245 - Base	std
+79247	std
+79256	std
+79257	std
+79257 - Base	std
+79285	std
+79285 - Base	std
+79286	std
+79287	std
+79288	std
+79289	std
+79294	std
+79294 - Base	std
+79296	std
+79300	std
+79301	std
+79302	std
+79366	std
+79367	std
+79368	std
+79371	std
+79371 - Base	std
+79388	std
+79388 - Base	std
+79399	std
+79399 - Base	std
+79429	std
+79429 - Base	std
+79430	std
+79445	std
+79445 - Base	std
+79449	std
+79449 - Base	std
+79450	std
+79450 - Base	std
+79458	std
+79458 - Base	std
 79485	bulky
 79488	bulky
+79527	std
+79532	std
+79532 - Base	std
+79534	std
 79542	bulky
 79542 - Base	bulky
 79547	bulky
@@ -675,11 +2415,97 @@ id	shipping_label
 79601	bulky
 79602	bulky
 79603	bulky
+79609	std
+79609 - Base	std
+79610	std
+79617	std
+79617 - Base	std
+79621	std
+79621 - Base	std
+79626	std
+79626 - Base	std
 79655	shoe
 79658	shoe
 79659	shoe
+79678	std
+79678 - Base	std
+79712	std
+79712 - Base	std
+79713	std
+79715	std
+79715 - Base	std
+79716	std
+79724	std
+79724 - Base	std
+79725	std
+79726	std
+79727	std
+79728	std
+79728 - Base	std
+79730	std
+79733	std
+79733 - Base	std
+79754	std
+79754 - Base	std
+79755	std
+79755 - Base	std
+79757	std
+79775	std
+79775 - Base	std
+79784	std
+79784 - Base	std
+79785	std
+79787	std
+79788	std
+79791	std
+79791 - Base	std
+79792	std
+79793	std
+79794	std
+79795	std
+79796	std
+79798	std
+79799	std
+79800	std
+79800 - Base	std
+79802	std
+79803	std
+79808	std
+79808 - Base	std
+79813	std
+79813 - Base	std
+79816	std
+79816 - Base	std
+79817	std
+79818	std
+79822	std
+79822 - Base	std
+79825	std
+79827	std
+79828	std
+79828 - Base	std
+79829	std
+79830	std
+79838	std
+79838 - Base	std
+79846	std
+79846 - Base	std
+79870	std
+79870 - Base	std
+79877	std
+79877 - Base	std
+79892	std
+79892 - Base	std
+79900	std
+79900 - Base	std
 79902	bulky
 79902 - Base	bulky
+79912	std
+79912 - Base	std
+79913	std
+79913 - Base	std
+79914	std
+79914 - Base	std
 79916	bulky
 79916 - Base	bulky
 79942	shoe
@@ -687,6 +2513,11 @@ id	shipping_label
 79945	shoe
 79948	shoe
 79953	shoe
+79956	std
+79959	std
+79960	std
+79960 - Base	std
+79961	std
 79981	bulky
 79981 - Base	bulky
 79984	bulky
@@ -703,13 +2534,27 @@ id	shipping_label
 80000	bulky
 80005	bulky
 80005 - Base	bulky
+80012	std
+80012 - Base	std
+80013	std
+80014	std
+80014 - Base	std
+80015	std
+80027	std
+80027 - Base	std
+80028	std
+80028 - Base	std
 80029	bulky
 80029 - Base	bulky
+80031	std
+80031 - Base	std
 80040	bulky
 80040 - Base	bulky
 80042	bulky
 80044	bulky
 80044 - Base	bulky
+80060	std
+80060 - Base	std
 80061	bulky
 80061 - Base	bulky
 80063	bulky
@@ -734,11 +2579,80 @@ id	shipping_label
 80183	bulky
 80184	bulky
 80185	bulky
+80188	std
+80188 - Base	std
+80190	std
+80190 - Base	std
+80191	std
+80193	std
+80193 - Base	std
+80194	std
+80195	std
+80196	std
+80196 - Base	std
+80197	std
+80198	std
+80214	std
+80214 - Base	std
+80224	std
+80224 - Base	std
 80225	bulky
 80225 - Base	bulky
 80226	bulky
+80230	std
+80230 - Base	std
 80232	bulky
 80232 - Base	bulky
+80234	std
+80234 - Base	std
+80236	std
+80236 - Base	std
+80240	std
+80240 - Base	std
+80241	std
+80241 - Base	std
+80244	std
+80250	std
+80250 - Base	std
+80297	std
+80297 - Base	std
+80309	std
+80309 - Base	std
+80310	std
+80313	std
+80322	std
+80322 - Base	std
+80323	std
+80332	std
+80332 - Base	std
+80336	std
+80336 - Base	std
+80340	std
+80366	std
+80366 - Base	std
+80367	std
+80368	std
+80370	std
+80370 - Base	std
+80372	std
+80372 - Base	std
+80373	std
+80388	std
+80388 - Base	std
+80389	std
+80389 - Base	std
+80390	std
+80391	std
+80392	std
+80409	std
+80409 - Base	std
+80410	std
+80412	std
+80414	std
+80420	std
+80420 - Base	std
+80421	std
+80422	std
 80427	bulky
 80427 - Base	bulky
 80429	bulky
@@ -764,29 +2678,171 @@ id	shipping_label
 80482	bulky
 80484	bulky
 80485	bulky
+80488	std
+80488 - Base	std
+80489	std
+80490	std
+80490 - Base	std
+80492	std
+80493	std
+80494	std
+80494 - Base	std
+80497	std
+80499	std
 80508	bulky
 80508 - Base	bulky
 80509	bulky
+80521	std
+80521 - Base	std
+80522	std
+80524	std
+80524 - Base	std
+80529	std
+80529 - Base	std
+80531	std
+80531 - Base	std
+80532	std
+80537	std
+80537 - Base	std
+80542	std
+80542 - Base	std
+80543	std
+80551	std
+80553	std
+80554	std
+80564	std
+80564 - Base	std
+80565	std
+80569	std
+80569 - Base	std
+80573	std
+80576	std
+80576 - Base	std
+80577	std
+80577 - Base	std
+80580	std
 80587	bulky
 80587 - Base	bulky
+80591	std
+80591 - Base	std
+80605	std
+80606	std
 80610	bulky
 80610 - Base	bulky
 80612	bulky
 80612 - Base	bulky
 80613	bulky
+80637	std
+80637 - Base	std
+80658	std
+80658 - Base	std
+80659	std
+80660	std
+80660 - Base	std
+80662	std
+80662 - Base	std
+80663	std
+80665	std
 80679	bulky
 80679 - Base	bulky
 80680	bulky
 80694	bulky
 80694 - Base	bulky
+80733	std
+80733 - Base	std
+80734	std
+80744	std
+80744 - Base	std
+80746	std
+80746 - Base	std
+80750	std
+80750 - Base	std
+80751	std
+80752	std
+80755	std
+80755 - Base	std
+80756	std
+80756 - Base	std
+80757	std
+80759	std
+80759 - Base	std
+80760	std
+80762	std
+80762 - Base	std
+80764	std
+80764 - Base	std
+80766	std
+80766 - Base	std
+80767	std
+80767 - Base	std
+80768	std
+80769	std
+80769 - Base	std
 80776	bulky
 80776 - Base	bulky
 80777	bulky
 80778	bulky
 80779	bulky
+80786	std
+80786 - Base	std
+80787	std
+80788	std
+80788 - Base	std
+80789	std
+80789 - Base	std
+80797	std
+80797 - Base	std
+80800	std
 80813	bulky
 80813 - Base	bulky
 80814	bulky
+80827	std
+80827 - Base	std
+810081079976	std
+810120802503	std
+810120802947	std
+810120805443	std
+810120805450	std
+810120805450 - Base	std
+810120805733	std
+810120805740	std
+810120805740 - Base	std
+810120808536	std
+810120808536 - Base	std
+810152600498	std
+810152600498 - Base	std
+810152604946	std
+810152606940	std
+810152608043	std
+810152608043 - Base	std
+810152608197	std
+810152608319	std
+810152608319 - Base	std
+810152608326	std
+810161596782	std
+810161596782 - Base	std
+810161598137	std
+810161598144	std
+810161598144 - Base	std
+810161598168	std
+810161598168 - Base	std
+810161598175	std
+810161598175 - Base	std
+810161598182	std
+810161598182 - Base	std
+810161598236	std
+810161598342	std
+810161598359	std
+810161598380	std
+810161598403	std
+810161598410	std
+810161598427	std
+810161598434	std
+810161598441	std
+810192742516	std
+810192742516 - Base	std
+812215024197	std
+812215027297	std
 81824	shoe
 81824 - Base	shoe
 81825	shoe
@@ -805,11 +2861,66 @@ id	shipping_label
 81873 - Base	bulky
 81875	bulky
 81875 - Base	bulky
+81891	std
+81891 - Base	std
+81892	std
+81892 - Base	std
+81893	std
+81893 - Base	std
+81908	std
+81908 - Base	std
+81909	std
 81946	bulky
 81946 - Base	bulky
 81949	bulky
+81964	std
+81970	std
+81972	std
+81986	std
+81986 - Base	std
+81987	std
+81989	std
+81989 - Base	std
+81991	std
+81991 - Base	std
+81992	std
+82012	std
+82012 - Base	std
+82021	std
+82022	std
+82024	std
+82024 - Base	std
+82025	std
+82025 - Base	std
+82026	std
+82027	std
+82027 - Base	std
+82028	std
+82030	std
+82030 - Base	std
+82031	std
+82032	std
+82033	std
+82036	std
+82039	std
+82039 - Base	std
+82040	std
 82042	bulky
 82042 - Base	bulky
+82048	std
+82048 - Base	std
+82050	std
+82052	std
+82053	std
+82062	std
+82062 - Base	std
+82096	std
+82097	std
+82098	std
+82099	std
+82101	std
+82101 - Base	std
+82102	std
 82117	shoe
 82117 - Base	shoe
 82118	shoe
@@ -821,6 +2932,38 @@ id	shipping_label
 82143 - Base	bulky
 82148	bulky
 82149	bulky
+82158	std
+82158 - Base	std
+82159	std
+82160	std
+82160 - Base	std
+82163	std
+82163 - Base	std
+82164	std
+82173	std
+82173 - Base	std
+82195	std
+82214	std
+82214 - Base	std
+82215	std
+82217	std
+82217 - Base	std
+82223	std
+82223 - Base	std
+82226	std
+82226 - Base	std
+82227	std
+82228	std
+82232	std
+82232 - Base	std
+82235	std
+82238	std
+82238 - Base	std
+82240	std
+82241	std
+82243	std
+82243 - Base	std
+82244	std
 82249	shoe
 82249 - Base	shoe
 82254	shoe
@@ -833,11 +2976,60 @@ id	shipping_label
 82264	shoe
 82264 - Base	shoe
 82265	shoe
+82269	std
+82269 - Base	std
+82270	std
+82271	std
+82273	std
+82273 - Base	std
+82277	std
+82279	std
+82279 - Base	std
+82281	std
+82281 - Base	std
+82283	std
+82284	std
 82306	bulky
 82320	bulky
 82324	bulky
+82333	std
+82333 - Base	std
+82340	std
+82340 - Base	std
+82343	std
+82346	std
+82346 - Base	std
+82351	std
+82351 - Base	std
+82352	std
+82354	std
+82354 - Base	std
+82357	std
+82357 - Base	std
+82358	std
+82366	std
+82366 - Base	std
+82380	std
+82380 - Base	std
+82381	std
+82381 - Base	std
+82390	std
+82390 - Base	std
+82399	std
+82400	std
+82401	std
+82402	std
+82402 - Base	std
+82408	std
+82408 - Base	std
+82409	std
+82412	std
+82414	std
+82414 - Base	std
+82415	std
 82440	bulky
 82440 - Base	bulky
+82442	std
 82447	shoe
 82447 - Base	shoe
 82449	shoe
@@ -846,6 +3038,31 @@ id	shipping_label
 82457	shoe
 82459	shoe
 82460	shoe
+82464	std
+82464 - Base	std
+82466	std
+82466 - Base	std
+82471	std
+82471 - Base	std
+82472	std
+82478	std
+82478 - Base	std
+82485	std
+82485 - Base	std
+82486	std
+82487	std
+82488	std
+82488 - Base	std
+82489	std
+82490	std
+82495	std
+82495 - Base	std
+82496	std
+82497	std
+82498	std
+82500	std
+82500 - Base	std
+82502	std
 82510	shoe
 82511	shoe
 82512	shoe
@@ -856,6 +3073,24 @@ id	shipping_label
 82520	shoe
 82534	shoe
 82534 - Base	shoe
+82540	std
+82540 - Base	std
+82549	std
+82550	std
+82551	std
+82552	std
+82552 - Base	std
+82553	std
+82553 - Base	std
+82554	std
+82556	std
+82556 - Base	std
+82557	std
+82557 - Base	std
+82558	std
+82560	std
+82562	std
+82562 - Base	std
 82566	shoe
 82566 - Base	shoe
 82567	shoe
@@ -868,6 +3103,18 @@ id	shipping_label
 82585	shoe
 82586	shoe
 82588	shoe
+82600	std
+82600 - Base	std
+82601	std
+82602	std
+82602 - Base	std
+82615	std
+82615 - Base	std
+82617	std
+82618	std
+82619	std
+82620	std
+82621	std
 82624	shoe
 82624 - Base	shoe
 82627	shoe
@@ -878,6 +3125,69 @@ id	shipping_label
 82634	shoe
 82636	shoe
 82639	shoe
+82644	std
+82644 - Base	std
+82645	std
+82646	std
+82647	std
+82648	std
+82649	std
+82650	std
+82652	std
+82652 - Base	std
+82653	std
+82654	std
+82655	std
+82655 - Base	std
+82666	std
+82666 - Base	std
+82667	std
+82668	std
+82671	std
+82671 - Base	std
+82672	std
+82673	std
+82673 - Base	std
+82674	std
+82676	std
+82677	std
+82687	std
+82687 - Base	std
+82689	std
+82690	std
+82691	std
+82696	std
+82696 - Base	std
+82697	std
+82702	std
+82703	std
+82703 - Base	std
+82704	std
+82705	std
+82706	std
+82708	std
+82709	std
+82709 - Base	std
+82713	std
+82713 - Base	std
+82715	std
+82715 - Base	std
+82716	std
+82717	std
+82720	std
+82725	std
+82725 - Base	std
+82732	std
+82732 - Base	std
+82733	std
+82733 - Base	std
+82734	std
+82735	std
+82736	std
+82736 - Base	std
+82746	std
+82746 - Base	std
+82748	std
 82759	bulky
 82759 - Base	bulky
 82766	bulky
@@ -886,20 +3196,265 @@ id	shipping_label
 82786 - Base	bulky
 82791	bulky
 82791 - Base	bulky
+82803	std
+82803 - Base	std
+82815	std
+82817	std
+82817 - Base	std
+82818	std
+82820	std
+82820 - Base	std
 82828	bulky
 82828 - Base	bulky
 82829	bulky
+82839	std
+82839 - Base	std
+82840	std
+82841	std
+82841 - Base	std
+82843	std
+82843 - Base	std
+82844	std
+82862	std
+82862 - Base	std
+82870	std
+82870 - Base	std
+82871	std
+82873	std
+82875	std
+82875 - Base	std
+82876	std
+82878	std
+82879	std
+82880	std
+82882	std
+82882 - Base	std
+82883	std
+82884	std
+82885	std
+82886	std
+82891	std
+82891 - Base	std
+82892	std
+82892 - Base	std
+82893	std
+82894	std
+82896	std
+82898	std
+82898 - Base	std
+82900	std
+82903	std
+82908	std
+82908 - Base	std
+82909	std
+82909 - Base	std
+82910	std
+82911	std
+82912	std
+82913	std
+82915	std
+82917	std
+82917 - Base	std
+82921	std
+82926	std
+82926 - Base	std
+82927	std
+82932	std
+82932 - Base	std
+82933	std
+82934	std
+82935	std
+82936	std
+82936 - Base	std
+82937	std
+82938	std
+82939	std
+82940	std
+82940 - Base	std
+82941	std
+82942	std
+82943	std
+82943 - Base	std
+82944	std
+82945	std
+82947	std
+82947 - Base	std
+82948	std
+82949	std
+82949 - Base	std
+82950	std
+82950 - Base	std
+82954	std
+82957	std
+82957 - Base	std
+82961	std
+82961 - Base	std
+82962	std
+82964	std
+82964 - Base	std
+82973	std
+82973 - Base	std
+82978	std
+82978 - Base	std
+82987	std
+82987 - Base	std
+82992	std
+82992 - Base	std
+82993	std
+82995	std
+82995 - Base	std
+82996	std
+82997	std
+82998	std
+83005	std
+83006	std
+83007	std
+83008	std
+83009	std
+83009 - Base	std
+83011	std
+83012	std
+83017	std
+83018	std
+83019	std
+83021	std
+83021 - Base	std
+83022	std
+83023	std
+83027	std
+83027 - Base	std
+83028	std
+83035	std
+83035 - Base	std
+83036	std
+83037	std
+83038	std
+83039	std
+83040	std
+83041	std
+83054	std
+83054 - Base	std
+83055	std
+83056	std
+83056 - Base	std
+83057	std
+83058	std
+83059	std
+83059 - Base	std
+83060	std
+83061	std
+83061 - Base	std
+83062	std
+83063	std
+83068	std
+83068 - Base	std
+83069	std
+83070	std
+83071	std
+83073	std
+83073 - Base	std
+83074	std
+83075	std
+83076	std
+83077	std
+83078	std
+83079	std
+83079 - Base	std
+83080	std
+83081	std
 83082	bulky
 83082 - Base	bulky
 83083	bulky
 83084	bulky
 83085	bulky
 83086	bulky
+83094	std
+83094 - Base	std
+83095	std
+83096	std
+83097	std
+83097 - Base	std
+83098	std
+83099	std
+83106	std
+83106 - Base	std
+83107	std
+83109	std
+83109 - Base	std
+83110	std
+83111	std
+83113	std
+83113 - Base	std
+83114	std
+83117	std
+83117 - Base	std
+83118	std
+83118 - Base	std
+83119	std
+83120	std
+83120 - Base	std
+83121	std
+83122	std
+83122 - Base	std
+83123	std
+83123 - Base	std
+83124	std
+83125	std
+83125 - Base	std
+83126	std
+83126 - Base	std
+83127	std
+83127 - Base	std
+83128	std
+83128 - Base	std
+83129	std
+83129 - Base	std
+83130	std
+83130 - Base	std
+83131	std
+83132	std
+83132 - Base	std
+83133	std
+83134	std
+83134 - Base	std
+83135	std
+83136	std
+83136 - Base	std
+83137	std
+83138	std
 83143	bulky
 83143 - Base	bulky
 83144	bulky
 83144 - Base	bulky
 83145	bulky
+83146	std
+83146 - Base	std
+83148	std
+83149	std
+83150	std
+83151	std
+83152	std
+83153	std
+83154	std
+83155	std
+83156	std
+83157	std
+83157 - Base	std
+83159	std
+83161	std
+83161 - Base	std
+83162	std
+83162 - Base	std
+83163	std
+83163 - Base	std
+83164	std
+83164 - Base	std
+83165	std
+83165 - Base	std
+83166	std
+83166 - Base	std
+83167	std
+83167 - Base	std
 83169	shoe
 83169 - Base	shoe
 83170	shoe
@@ -907,15 +3462,314 @@ id	shipping_label
 83173	shoe
 83174	shoe
 83175	shoe
+83178	std
+83178 - Base	std
+83179	std
+83180	std
+83181	std
+83185	std
+83185 - Base	std
+83189	std
 83199	shoe
 83199 - Base	shoe
 83200	shoe
 83201	shoe
 83204	shoe
+83205	std
+83205 - Base	std
+83206	std
+83207	std
+83209	std
+83210	std
+83210 - Base	std
+83211	std
+83212	std
+83213	std
+83214	std
+83214 - Base	std
+83215	std
+83216	std
+83217	std
+83217 - Base	std
+83218	std
+83218 - Base	std
+83219	std
+83220	std
+83221	std
+83221 - Base	std
+83223	std
+83224	std
+83226	std
+83226 - Base	std
+83227	std
+83228	std
+83229	std
+83229 - Base	std
+83230	std
+83231	std
+83232	std
+83232 - Base	std
+83233	std
+83234	std
+83235	std
+83235 - Base	std
+83236	std
+83242	std
+83247	std
+83247 - Base	std
+83248	std
+83248 - Base	std
+83249	std
+83250	std
+83251	std
+83255	std
+83255 - Base	std
+83256	std
+83257	std
+83258	std
+83258 - Base	std
+83259	std
+83259 - Base	std
+83260	std
+83261	std
+83262	std
+83262 - Base	std
+83263	std
+83263 - Base	std
+83264	std
 83265	bulky
 83265 - Base	bulky
 83266	bulky
 83267	bulky
+83268	std
+83269	std
+83270	std
+83272	std
+83273	std
+83274	std
+83276	std
+83276 - Base	std
+83277	std
+83278	std
+83279	std
+83279 - Base	std
+83280	std
+83281	std
+83282	std
+83284	std
+83284 - Base	std
+83285	std
+83287	std
+83288	std
+83288 - Base	std
+83289	std
+83290	std
+83292	std
+83292 - Base	std
+83293	std
+83293 - Base	std
+83295	std
+83296	std
+83297	std
+83297 - Base	std
+83298	std
+83299	std
+83300	std
+83301	std
+83301 - Base	std
+83302	std
+83303	std
+83304	std
+83305	std
+83305 - Base	std
+83306	std
+83307	std
+83311	std
+83312	std
+83312 - Base	std
+83313	std
+83314	std
+83315	std
+83316	std
+83317	std
+83318	std
+83320	std
+83320 - Base	std
+83321	std
+83322	std
+83322 - Base	std
+83324	std
+83326	std
+83326 - Base	std
+83328	std
+83328 - Base	std
+83329	std
+83330	std
+83331	std
+83332	std
+83333	std
+83334	std
+83334 - Base	std
+83335	std
+83336	std
+83337	std
+83337 - Base	std
+83338	std
+83339	std
+83342	std
+83342 - Base	std
+83343	std
+83344	std
+83345	std
+83346	std
+83346 - Base	std
+83347	std
+83348	std
+83349	std
+83354	std
+83354 - Base	std
+83355	std
+83356	std
+83357	std
+83357 - Base	std
+83358	std
+83359	std
+83359 - Base	std
+83360	std
+83361	std
+83362	std
+83362 - Base	std
+83363	std
+83364	std
+83365	std
+83366	std
+83367	std
+83368	std
+83369	std
+83370	std
+83371	std
+83371 - Base	std
+83372	std
+83373	std
+83374	std
+83375	std
+83375 - Base	std
+83376	std
+83377	std
+83378	std
+83379	std
+83380	std
+83381	std
+83381 - Base	std
+83382	std
+83383	std
+83384	std
+83384 - Base	std
+83386	std
+83387	std
+83387 - Base	std
+83388	std
+83389	std
+83390	std
+83391	std
+83392	std
+83393	std
+83393 - Base	std
+83394	std
+83395	std
+83396	std
+83397	std
+83398	std
+83399	std
+83399 - Base	std
+83400	std
+83401	std
+83402	std
+83403	std
+83404	std
+83404 - Base	std
+83405	std
+83406	std
+83407	std
+83408	std
+83408 - Base	std
+83410	std
+83410 - Base	std
+83411	std
+83413	std
+83414	std
+83414 - Base	std
+83415	std
+83416	std
+83417	std
+83418	std
+83419	std
+83419 - Base	std
+83420	std
+83421	std
+83421 - Base	std
+83422	std
+83423	std
+83424	std
+83425	std
+83426	std
+83427	std
+83428	std
+83429	std
+83430	std
+83431	std
+83432	std
+83433	std
+83434	std
+83435	std
+83436	std
+83437	std
+83437 - Base	std
+83438	std
+83439	std
+83440	std
+83440 - Base	std
+83441	std
+83442	std
+83443	std
+83443 - Base	std
+83444	std
+83445	std
+83446	std
+83447	std
+83448	std
+83449	std
+83449 - Base	std
+83450	std
+83451	std
+83452	std
+83453	std
+83454	std
+83455	std
+83455 - Base	std
+83456	std
+83457	std
+83457 - Base	std
+83458	std
+83459	std
+83460	std
+83461	std
+83462	std
+83463	std
+83464	std
+83465	std
+83466	std
+83467	std
+83467 - Base	std
+83468	std
+83469	std
+83470	std
+83471	std
+83472	std
+83473	std
+83474	std
+83475	std
+83476	std
 83477	shoe
 83477 - Base	shoe
 83478	shoe
@@ -925,6 +3779,38 @@ id	shipping_label
 83482	shoe
 83483	shoe
 83484	shoe
+83486	std
+83488	std
+83489	std
+83489 - Base	std
+83490	std
+83491	std
+83492	std
+83493	std
+83494	std
+83495	std
+83496	std
+83497	std
+83497 - Base	std
+83498	std
+83499	std
+83500	std
+83501	std
+83501 - Base	std
+83502	std
+83503	std
+83504	std
+83505	std
+83506	std
+83506 - Base	std
+83507	std
+83508	std
+83509	std
+83510	std
+83510 - Base	std
+83511	std
+83512	std
+83513	std
 83514	bulky
 83514 - Base	bulky
 83515	bulky
@@ -1075,11 +3961,104 @@ id	shipping_label
 83654	shoe
 83655	shoe
 83656	shoe
+83657	std
+83657 - Base	std
+83658	std
+83659	std
+83660	std
+83661	std
+83662	std
+83663	std
+83663 - Base	std
+83664	std
+83665	std
+83666	std
+83667	std
+83668	std
+83669	std
+83670	std
+83671	std
+83672	std
+83673	std
+83674	std
+83675	std
+83675 - Base	std
+83676	std
+83677	std
+83678	std
+83678 - Base	std
+83679	std
+83680	std
+83681	std
+83681 - Base	std
+83682	std
+83683	std
+83684	std
+83684 - Base	std
+83685	std
+83686	std
+83687	std
+83688	std
+83688 - Base	std
+83689	std
+83690	std
+83691	std
+83692	std
+83692 - Base	std
+83693	std
+83694	std
+83695	std
+83695 - Base	std
+83696	std
+83697	std
+83698	std
+83699	std
+83699 - Base	std
+83700	std
+83701	std
+83702	std
+83703	std
+83703 - Base	std
+83704	std
+83705	std
+83706	std
+83706 - Base	std
+83707	std
+83708	std
+83709	std
+83710	std
+83711	std
+83712	std
+83712 - Base	std
+83713	std
+83714	std
+83715	std
+83716	std
+83717	std
+83718	std
+83719	std
+83720	std
+83720 - Base	std
+83721	std
+83722	std
+83723	std
+83724	std
+83724 - Base	std
+83725	std
+83726	std
 83727	bulky
 83727 - Base	bulky
 83728	bulky
 83729	bulky
 83730	bulky
+83731	std
+83731 - Base	std
+83732	std
+83733	std
+83734	std
+83734 - Base	std
+83735	std
+83736	std
 83737	bulky
 83737 - Base	bulky
 83738	bulky
@@ -1095,10 +4074,53 @@ id	shipping_label
 83745	bulky
 83746	bulky
 83747	bulky
+83748	std
+83748 - Base	std
+83749	std
+83750	std
 83751	bulky
 83751 - Base	bulky
 83752	bulky
 83753	bulky
+83754	std
+83754 - Base	std
+83755	std
+83756	std
+83757	std
+83757 - Base	std
+83758	std
+83759	std
+83760	std
+83760 - Base	std
+83761	std
+83762	std
+83763	std
+83764	std
+83765	std
+83766	std
+83767	std
+83768	std
+83769	std
+83770	std
+83771	std
+83772	std
+83772 - Base	std
+83773	std
+83774	std
+83775	std
+83776	std
+83777	std
+83778	std
+83779	std
+83780	std
+83780 - Base	std
+83781	std
+83782	std
+83783	std
+83784	std
+83785	std
+83786	std
+83787	std
 83788	shoe
 83788 - Base	shoe
 83789	shoe
@@ -1134,6 +4156,105 @@ id	shipping_label
 83817	shoe
 83818	shoe
 83819	shoe
+83822	std
+83822 - Base	std
+83823	std
+83824	std
+83824 - Base	std
+83825	std
+83826	std
+83826 - Base	std
+83827	std
+83828	std
+83829	std
+83830	std
+83830 - Base	std
+83831	std
+83832	std
+83833	std
+83834	std
+83835	std
+83836	std
+83837	std
+840056906693	std
+840056906693 - Base	std
+840056951372	std
+840056951372 - Base	std
+840056951662	std
+840056951662 - Base	std
+840056951679	std
+840056951693	std
+840056952003	std
+840056952003 - Base	std
+840056952034	std
+840056952478	std
+840056952478 - Base	std
+840056952614	std
+840056953352	std
+840056953932	std
+840056954021	std
+840056954021 - Base	std
+840492778168	std
+840492778168 - Base	std
+840492778182	std
+840492778205	std
+840492797671	std
+840492797671 - Base	std
+840492797688	std
+840492797695	std
+840492797916	std
+840492797916 - Base	std
+840492797923	std
+840492797930	std
+840492797947	std
+840546500622	std
+840546500622 - Base	std
+840546500639	std
+840546500646	std
+840546500721	std
+840546500721 - Base	std
+840546500738	std
+840546500745	std
+840546501872	std
+840546501889	std
+840546501896	std
+840546501926	std
+840546501933	std
+840546501940	std
+840546502527	std
+840546502527 - Base	std
+840546502534	std
+840546502541	std
+840546502558	std
+840546503562	std
+840546503579	std
+840546503586	std
+840546503593	std
+840546504941	std
+840546504941 - Base	std
+840546504958	std
+840546504965	std
+840546504972	std
+840546505696	std
+840546505696 - Base	std
+840546505702	std
+840546505719	std
+840546506488	std
+840546506488 - Base	std
+840546506495	std
+840546506501	std
+840546506518	std
+840546508987	std
+840546508994	std
+840546509007	std
+840546509014	std
+840546546231	std
+840546546248	std
+840546546255	std
+840546546262	std
+840546546316	std
+840546547184	std
+840546547214	std
 8721164504037	bulky
 8721164504037 - Base	bulky
 8721164504044	bulky
@@ -1158,3 +4279,93 @@ id	shipping_label
 8721164508639	bulky
 8721164508639 - Base	bulky
 8721164508653	bulky
+883510598515	std
+883510625327	std
+883510625334	std
+883510625341	std
+883510638006	std
+883510638006 - Base	std
+883510638013	std
+883510638020	std
+883510638037	std
+883510642324	std
+883510651098	std
+883510651098 - Base	std
+883510651104	std
+883510651111	std
+883510651128	std
+883510651357	std
+883510651364	std
+883510651579	std
+883510651586	std
+883510651593	std
+883510651814	std
+883510651814 - Base	std
+883510651821	std
+883510651838	std
+883510651845	std
+883510652637	std
+883510652637 - Base	std
+883510652644	std
+883510652651	std
+883510652668	std
+883510653566	std
+883510653580	std
+883510653597	std
+883510653726	std
+883510653726 - Base	std
+883510662520	std
+883510662940	std
+883510662971	std
+883510664265	std
+883510669925	std
+883510670419	std
+883510673014	std
+883510673717	std
+883510673724	std
+883510673731	std
+883510673748	std
+883510676077	std
+883510676084	std
+883510676091	std
+883510676107	std
+883510677685	std
+883510677692	std
+883510677708	std
+883510679092	std
+883510679290	std
+883510679290 - Base	std
+883510679306	std
+883510679450	std
+883510679467	std
+883510679474	std
+883510679481	std
+883510680692	std
+883510680692 - Base	std
+883510680708	std
+883510680715	std
+883510681279	std
+883510681279 - Base	std
+883510681286	std
+883510681286 - Base	std
+883510686861	std
+886888753258	std
+886888753265	std
+886888753975	std
+886888775786	std
+886888775816	std
+886888775847	std
+888392598332	std
+888392598332 - Base	std
+888392641427	std
+888392641427 - Base	std
+888392691941	std
+889049009560	std
+889049214650	std
+889049216401	std
+9781734176124	std
+9781734176148	std
+9781734176155	std
+9781735556222	std
+9781960230218	std
+9781970190090	std
