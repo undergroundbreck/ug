@@ -563,3 +563,6 @@ function bar(){if(!SMS)return;D.querySelectorAll(".key-info-bar").forEach(functi
 function run(){try{mv();txt();bar()}catch(e){}}
 run();if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",run);var n=0,iv=setInterval(function(){run();if(++n>60)clearInterval(iv)},250);
 if(window.Ecwid&&Ecwid.OnPageLoaded)Ecwid.OnPageLoaded.add(function(){setTimeout(run,300)});else{var w=setInterval(function(){if(window.Ecwid&&Ecwid.OnPageLoaded){clearInterval(w);Ecwid.OnPageLoaded.add(function(){setTimeout(run,300)})}},500)}}();
+
+/* Round 10 11/30/26: banner makes clear free size swaps are for shoes only. "Shoes ship free + free size swaps" becomes "Shoes: free shipping + free size swaps" (SMS: exchanges). Runs on a light 1s check so it survives Ecwid re-rendering the bar. */
+!function(){if(window.__r10)return;window.__r10=1;var D=document,R=/Shoes ship free \+ free size (swaps|exchanges)/i;function f(){var b=D.querySelectorAll(".key-info-bar");for(var i=0;i<b.length;i++){var h=b[i].innerHTML;if(R.test(h))b[i].innerHTML=h.replace(R,function(m,w){return"Shoes: free shipping + free size "+w.toLowerCase()})}}f();if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",f);setInterval(f,1000)}();
