@@ -175,15 +175,6 @@ id	shipping_label
 10563	std
 10564	std
 10565	std
-10571	std
-10572	std
-10573	std
-10574	std
-10575	std
-10575 - Base	std
-10576	std
-10577	std
-10578	std
 106	std
 10652	std
 10653	std
@@ -3044,31 +3035,6 @@ id	shipping_label
 190107642750	std
 190107642750 - Base	std
 190107642767	std
-190107680783	std
-190107680783 - Base	std
-190107680790	std
-190107681612	std
-190107681612 - Base	std
-190107681629	std
-190107681698	std
-190107681698 - Base	std
-190107682039	std
-190107682039 - Base	std
-190107682145	std
-190107682145 - Base	std
-190107682312	std
-190107682312 - Base	std
-190107682336	std
-190107682336 - Base	std
-190107683081	std
-190107683081 - Base	std
-190107683296	std
-190107683296 - Base	std
-190107684873	std
-190107684873 - Base	std
-190107685061	std
-190107685061 - Base	std
-190107685078	std
 19011	std
 19012	std
 19014	std
@@ -3600,10 +3566,6 @@ id	shipping_label
 19503	std
 19504	std
 195115269098	std
-19519	std
-19519 - Base	std
-19520	std
-19521	std
 19524	std
 195243	std
 19525	std
@@ -3729,7 +3691,6 @@ id	shipping_label
 19595	std
 19595 - Base	std
 19596	std
-195964065193	std
 195964065216	std
 195964426666	std
 195964508461	std
@@ -4078,6 +4039,7 @@ id	shipping_label
 197737034368	std
 197737034368 - Base	std
 197737034382	std
+197737034399	std
 197737034450	std
 197737034450 - Base	std
 197737034474	std
@@ -4099,6 +4061,7 @@ id	shipping_label
 197737175344	std
 197737175443	std
 197737175504	std
+197737175528	std
 197737175603	std
 197737175603 - Base	std
 197737175610	std
@@ -4992,14 +4955,13 @@ id	shipping_label
 529191 - Base	std
 530023	std
 535641	std
-536045	std
 544900	std
 546571	shoe
 547236	std
 547236 - Base	std
 548A2FP	std
-549232	std
-549232 - Base	std
+549232	bulky
+549232 - Base	bulky
 552553	shoe
 552811-245	std
 552811-250	std
@@ -5618,6 +5580,10 @@ id	shipping_label
 8021440	std
 802917	std
 803478	std
+8040EclL	std
+8040EclM	std
+8040EclS	std
+8040EclS - Base	std
 8051406194031	std
 8051406194215	std
 8051406194246	std
@@ -5796,7 +5762,7 @@ id	shipping_label
 819618024946	shoe
 819618024960	shoe
 821036	std
-823585	std
+823585	bulky
 826922	std
 826922 - Base	std
 827886680931	std
@@ -5912,11 +5878,13 @@ id	shipping_label
 840467609855	std
 840467612589	std
 840467613319	std
+840467613326	std
 840467613333	std
 840467613333 - Base	std
 840467613340	std
 840467613357	std
 840467613357 - Base	std
+840467613364	std
 840467613371	std
 840467613371 - Base	std
 840467613388	std
@@ -6215,7 +6183,6 @@ A42-S24-SPABY - Base	bulky
 A42-S25-DD	bulky
 A50A-S25-SPABY	bulky
 A50A-S25-SPABY - Base	bulky
-ABC-1881-org	std
 AG30-S25-DD	std
 AG30-S25-DD - Base	std
 AG60-F25-DDD	std
@@ -6399,6 +6366,7 @@ FPH-FRE-021	std
 FPH-S26-GFA	std
 FPH-S26-GFA - Base	std
 FPH-S26-STBL	std
+FPH-SHR-018	std
 FPH-TID-029	std
 FPH-TID-029 - Base	std
 GTS22-03	std
@@ -6575,9 +6543,6 @@ OspS16-21	std
 PAL-24-NA-L	std
 PAL-24-NA-M	std
 PAL-24-NA-M - Base	std
-PJ24T-BRD-L	std
-PJ24T-BRD-M	std
-PJ24T-BRD-XL	std
 PataF20-73	std
 PatagF17-78	std
 PetzS22-1	bulky
@@ -7028,7 +6993,7 @@ W121858	shoe
 W121859	shoe
 W121860	shoe
 W121861	shoe
-W121950	std
+W121950	bulky
 W121954	bulky
 W121957	shoe
 W121957 - Base	shoe
