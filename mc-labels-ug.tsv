@@ -2239,8 +2239,8 @@ id	shipping_label
 79021	std
 79043	std
 79044	std
-79050	std
-79050 - Base	std
+79050	bulky
+79050 - Base	bulky
 79057	std
 79057 - Base	std
 79061	std
@@ -2345,8 +2345,6 @@ id	shipping_label
 79450 - Base	std
 79458	std
 79458 - Base	std
-79485	bulky
-79488	bulky
 79527	std
 79532	std
 79532 - Base	std
@@ -2492,9 +2490,6 @@ id	shipping_label
 80012	std
 80012 - Base	std
 80013	std
-80014	std
-80014 - Base	std
-80015	std
 80027	std
 80027 - Base	std
 80028	std
@@ -2731,11 +2726,6 @@ id	shipping_label
 80768	std
 80769	std
 80769 - Base	std
-80776	bulky
-80776 - Base	bulky
-80777	bulky
-80778	bulky
-80779	bulky
 80786	std
 80786 - Base	std
 80787	std
@@ -2957,8 +2947,6 @@ id	shipping_label
 82357	std
 82357 - Base	std
 82358	std
-82366	std
-82366 - Base	std
 82380	std
 82380 - Base	std
 82381	std
@@ -3148,10 +3136,10 @@ id	shipping_label
 82791 - Base	bulky
 82803	std
 82803 - Base	std
-82815	std
-82817	std
-82817 - Base	std
-82818	std
+82815	bulky
+82817	bulky
+82817 - Base	bulky
+82818	bulky
 82820	std
 82820 - Base	std
 82828	bulky
@@ -3193,9 +3181,9 @@ id	shipping_label
 82898	std
 82898 - Base	std
 82900	std
-82903	std
-82908	std
-82908 - Base	std
+82903	bulky
+82908	bulky
+82908 - Base	bulky
 82909	std
 82909 - Base	std
 82910	std
@@ -3242,8 +3230,8 @@ id	shipping_label
 82962	std
 82964	std
 82964 - Base	std
-82973	std
-82973 - Base	std
+82973	bulky
+82973 - Base	bulky
 82978	std
 82978 - Base	std
 82987	std
@@ -3464,7 +3452,7 @@ id	shipping_label
 83235	std
 83235 - Base	std
 83236	std
-83242	std
+83242	bulky
 83247	std
 83247 - Base	std
 83248	std

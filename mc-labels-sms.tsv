@@ -3021,6 +3021,7 @@ id	shipping_label
 19010	std
 19010 - Base	std
 190107409247	std
+190107529006	std
 190107529013	std
 190107529013 - Base	std
 190107529020	std
@@ -3749,9 +3750,6 @@ id	shipping_label
 19607	std
 19608	std
 19609	std
-19610	std
-19610 - Base	std
-19611	std
 19612	std
 19612 - Base	std
 19613	std
@@ -4004,7 +4002,6 @@ id	shipping_label
 197642688755 - Base	std
 197642688915	std
 197642691014	std
-197642691212	std
 197642691335	std
 197642691335 - Base	std
 197643296607	shoe
@@ -4605,7 +4602,24 @@ id	shipping_label
 19970	shoe
 19971	shoe
 19972	std
-20008	std
+19994	std
+19994 - Base	std
+19995	std
+19996	std
+19997	std
+19997 - Base	std
+19998	std
+19999	std
+20000	std
+20000 - Base	std
+20001	std
+20002	std
+20003	std
+20004	std
+20005	std
+20005 - Base	std
+20006	std
+20007	std
 20010	bulky
 20013	std
 20014	std
@@ -6050,7 +6064,6 @@ id	shipping_label
 886798063577	std
 886798063584	std
 886798063607	std
-888907081380	std
 888907081489	std
 888907081526	std
 888907081533	std
@@ -6845,9 +6858,6 @@ W116531	std
 W116602	std
 W116602 - Base	std
 W116649	std
-W116707	std
-W116707 - Base	std
-W116709	std
 W116766	std
 W117231	std
 W117231 - Base	std
