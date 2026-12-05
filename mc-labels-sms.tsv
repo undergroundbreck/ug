@@ -1440,17 +1440,11 @@ id	shipping_label
 15962	std
 15971	std
 15971 - Base	std
-15972	std
-15972 - Base	std
 15983	std
 15984	std
 15985	std
 15986	std
 15987	std
-15988	std
-15989	std
-15990	std
-15992	std
 15997	shoe
 15997 - Base	shoe
 15998	shoe
@@ -1636,8 +1630,6 @@ id	shipping_label
 16442	std
 16442 - Base	std
 16444	std
-164447	bulky
-164447 - Base	bulky
 16445	std
 16446	std
 16446 - Base	std
@@ -2296,8 +2288,6 @@ id	shipping_label
 18114	std
 18114 - Base	std
 18115	std
-18117	std
-18117 - Base	std
 18118	std
 18118 - Base	std
 18120	std
@@ -4778,6 +4768,10 @@ id	shipping_label
 20237	bulky
 20238	std
 20239	std
+20246	std
+20247	std
+20248	std
+20249	std
 204747	shoe
 204747 - Base	shoe
 2053-3000-1	std
@@ -4870,7 +4864,6 @@ id	shipping_label
 3262	std
 327296	std
 327296 - Base	std
-330747	bulky
 3342540839151	std
 3342540839168	std
 334454	std
@@ -6783,7 +6776,6 @@ UU-ORCRSD3-XL	std
 VLF15-02	std
 VOLF07-01	bulky
 VOLF07-01 - Base	bulky
-VOLF07-06	std
 VOLF07-10	std
 VOLF07-12	std
 VOLF07-14	std
