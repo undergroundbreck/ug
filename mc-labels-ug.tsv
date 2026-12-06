@@ -1502,7 +1502,15 @@ id	shipping_label
 102179	std
 102180	std
 102181	std
+102184	std
+102184 - Base	std
+102185	std
+102185 - Base	std
 102187	bulky
+102189	std
+102189 - Base	std
+102190	std
+102191	std
 16383	std
 16383 - Base	std
 190107671415	std
@@ -2851,9 +2859,6 @@ id	shipping_label
 81908	std
 81908 - Base	std
 81909	std
-81946	bulky
-81946 - Base	bulky
-81949	bulky
 81964	std
 81970	std
 81972	std

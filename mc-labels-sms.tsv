@@ -111,6 +111,7 @@ id	shipping_label
 10163	std
 10163 - Base	std
 101689	std
+10170	std
 1027	std
 1027 - Base	std
 10270	std
@@ -1264,12 +1265,12 @@ id	shipping_label
 15611	std
 15612	std
 15613	std
-15622	std
-15622 - Base	std
-15628	std
-15629	std
-15630	std
-15631	std
+15622	shoe
+15622 - Base	shoe
+15628	shoe
+15629	shoe
+15630	shoe
+15631	shoe
 15639	std
 1564-007	std
 1564-008	std
@@ -2028,12 +2029,12 @@ id	shipping_label
 17540	std
 17540 - Base	std
 17541	std
-17554	std
-17554 - Base	std
-17555	std
-17556	std
-17557	std
-17558	std
+17554	shoe
+17554 - Base	shoe
+17555	shoe
+17556	shoe
+17557	shoe
+17558	shoe
 17568	std
 17568 - Base	std
 17569	std
@@ -2392,6 +2393,9 @@ id	shipping_label
 18256 - Base	std
 18257	std
 18258	std
+18259	std
+18259 - Base	std
+18260	std
 18261	std
 18262	std
 18263	std
@@ -2722,15 +2726,15 @@ id	shipping_label
 18680 - Base	std
 18681	std
 18682	std
-18683	std
-18684	std
-18685	std
-18686	std
+18683	shoe
+18684	shoe
+18685	shoe
+18686	shoe
 186915	bulky
-18692	std
-18693	std
-18694	std
-18695	std
+18692	shoe
+18693	shoe
+18694	shoe
+18695	shoe
 18702	std
 18702 - Base	std
 18703	std
@@ -4391,6 +4395,7 @@ id	shipping_label
 19838 - Base	std
 19839	std
 19840	std
+19843	std
 19849	std
 19849 - Base	std
 19850	std
@@ -4768,6 +4773,10 @@ id	shipping_label
 20237	bulky
 20238	std
 20239	std
+20243	std
+20243 - Base	std
+20244	std
+20244 - Base	std
 20246	std
 20247	std
 20248	std
@@ -4866,6 +4875,7 @@ id	shipping_label
 327296 - Base	std
 3342540839151	std
 3342540839168	std
+3342540847194	std
 334454	std
 336915	shoe
 344484	bulky
@@ -4970,11 +4980,11 @@ id	shipping_label
 549232	bulky
 549232 - Base	bulky
 552553	shoe
-552811-245	std
-552811-250	std
-552811-260	std
-552811-265	std
-560771-265	std
+552811-245	shoe
+552811-250	shoe
+552811-260	shoe
+552811-265	shoe
+560771-265	shoe
 568787632116	std
 569665	std
 569665 - Base	std
@@ -5599,16 +5609,16 @@ id	shipping_label
 8057963171713	bulky
 8057963460664	bulky
 8057963460701	bulky
-809410343758	std
-809410343758 - Base	std
-809410343765	std
-809410343772	std
-809410343789	std
-809410343796	std
-809410343819	std
-809410343826	std
-809410343833	std
-809410343840	std
+809410343758	shoe
+809410343758 - Base	shoe
+809410343765	shoe
+809410343772	shoe
+809410343789	shoe
+809410343796	shoe
+809410343819	shoe
+809410343826	shoe
+809410343833	shoe
+809410343840	shoe
 809639	std
 809639 - Base	std
 810007000008	bulky
@@ -6300,13 +6310,13 @@ BTM-EMO-CNT-4 - Base	std
 BTM-EMO-CNT-6	std
 BTM-EMO-CNT-8	std
 BirkS18-56	std
-BirkS19-01	std
-BirkS19-01 - Base	std
-BirkS19-02	std
-BirkS19-07	std
-BirkS19-08	std
-BirkS19-09	std
-BirkS19-10	std
+BirkS19-01	shoe
+BirkS19-01 - Base	shoe
+BirkS19-02	shoe
+BirkS19-07	shoe
+BirkS19-08	shoe
+BirkS19-09	shoe
+BirkS19-10	shoe
 Buc2-650-grn	std
 CBS07-40	std
 CBS17-24	std
@@ -6426,7 +6436,6 @@ I008019 - Base	std
 I008167	std
 I008167 - Base	std
 I008229	std
-I008520	std
 I008627	std
 I008646	std
 I008646 - Base	std
@@ -6555,6 +6564,13 @@ PetzS22-1 - Base	bulky
 PetzS22-10	std
 PetzS22-11	std
 PetzS22-12	std
+PetzS22-14	std
+PetzS22-14 - Base	std
+PetzS22-15	std
+PetzS22-16	std
+PetzS22-17	std
+PetzS22-18	std
+PetzS22-18 - Base	std
 PetzS22-19	std
 PetzS22-19 - Base	std
 PetzS22-2	bulky
@@ -6795,6 +6811,7 @@ W100-DSL-29-C	std
 W100-DSL-30-C	std
 W114846	std
 W114957	std
+W115027	std
 W115241	std
 W115241 - Base	std
 W115242	std
