@@ -366,3 +366,12 @@ go();if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",go);__ugG
 
 /* GA4 WEB ORDER SOURCE (12/14/26, Austin "fix this"): Ecwid sends GA4 "purchase" from its server, so most orders show as (not set) / Unassigned in GA4. This sends a browser-side "web_purchase" event (key event in GA4) with the order number and total, so GA4 can credit the channel that brought the shopper. Separate event name, so purchase revenue is never double counted. Once per order per tab. */
 ;(function(){if(window.__opGA)return;window.__opGA=1;function f(o){try{if(!o||!window.gtag)return;var id=String(o.orderNumber||o.id||"");if(!id)return;var k="opga"+id;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}gtag("event","web_purchase",{transaction_id:id,value:Math.round((Number(o.total)||0)*100)/100,currency:"USD"})}catch(e){}}(function w(){window.Ecwid&&Ecwid.OnOrderPlaced&&Ecwid.OnOrderPlaced.add?Ecwid.OnOrderPlaced.add(f):setTimeout(w,400)})()})();
+
+/* HOLIDAY HOURS 12/14/26 (Austin): SMS open 10am to 7pm every day Dec 14 to 24. Rewrites the homepage Visit block, FAQ and FAQ schema (the Instant Site tiles still say "until 7pm Dec 15 to 23, Christmas Eve 10am to 5pm"). The "Every day 10am to 7pm" line drops off on its own Dec 25; the holiday line stays through Jan 1. */
+(function(){if(window.__smsHol)return;window.__smsHol=1;var now=Date.now();if(now>=Date.parse("2027-01-02T00:00:00-07:00"))return;var pre=now<Date.parse("2026-12-25T00:00:00-07:00");
+var R=[[/[Oo]pen until 7pm Dec 15 to 23[.,] Christmas Eve 10am to 5pm/g,function(m){return(m.charAt(0)==="O"?"Open":"open")+" 10am to 7pm every day Dec 14 to 24"}]];
+function rp(v){var t=v;R.forEach(function(r){t=t.replace(r[0],r[1])});return t}
+function f(){try{var u=document.querySelector(".sms-visit__hours");if(pre&&u&&u.innerHTML.indexOf("10am to 6pm")>-1&&u.innerHTML.indexOf("through Dec 24")<0){u.innerHTML="<li>Every day through Dec 24 <b>10am to 7pm</b></li>"}
+document.querySelectorAll(".sms-visit__holiday, .sms-faq details p").forEach(function(p){var v=p.innerHTML,t=rp(v);if(t!==v)p.innerHTML=t});
+document.querySelectorAll('script[type="application/ld+json"]').forEach(function(s){var v=s.textContent,t=rp(v);if(t!==v)s.textContent=t})}catch(e){}}
+if(document.readyState!="loading")f();else document.addEventListener("DOMContentLoaded",f);new __smsMO(function(){f()}).observe(document.documentElement,{childList:true,subtree:true})})();
