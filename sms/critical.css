@@ -1335,3 +1335,4 @@ body:has(#tile-gdpr-banner) .sms-sb{bottom:60px!important}
 
 /* 12/17/26 River/paddle category dropped: hide it from the category menus */
 .sms-cat>li:has(>a[href*="/products/river-sports"]),.navigation-menu__list li:has(>a[href*="/products/river-sports"]){display:none!important}
+.sms-activity-tile[href*="/products/river-sports"]{display:none!important}
