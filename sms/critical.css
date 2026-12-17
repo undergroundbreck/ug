@@ -1194,7 +1194,6 @@ html body #ec-instantsite .ug-kib{display:block!important;position:relative;z-in
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-197097523{display:block!important;order:3}
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-193720009{display:block!important;order:4}
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-207587286{display:block!important;order:5}
-#ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-201524023{display:block!important;order:6}
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-203649356{display:block!important;order:7}
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-203657073{display:block!important;order:8}
 #ec-instantsite .ec-store__category-page--0 .grid__categories .grid-category--id-187000323{display:block!important;order:9}
@@ -1333,3 +1332,6 @@ body:has(#tile-gdpr-banner) .sms-sb{bottom:60px!important}
 /* 11/21/26 sister-shop line in the footer + sister-shop cards (xs.js) */
 .sms-ft p.sms-ft-sis{border-top:1px solid #222;margin:36px 0 0!important;padding:20px 0 0;text-align:center!important;font-size:14px!important;color:#9a9a9a!important}html body #ec-instantsite .footer-wrapper .sms-ft p.sms-ft-sis a,html body .sms-ft p.sms-ft-sis a{color:#e8622c!important;opacity:1!important;font-weight:700;text-decoration:none!important;border:0!important}.sms-ft-sis+.sms-ft-q{margin-top:18px;border-top:0}
 /* 12/3/26 CLS: on phones the announcement bar keeps one fixed 41px height while speed.js rewrites and fits its text (it bounced between 41, 45 and 59px, nudging the whole page up and down several times as it loaded) */@media(max-width:767px){html body #ec-instantsite #ug-kib.key-info-bar,html body #ug-kib.key-info-bar{min-height:41px!important;box-sizing:border-box!important}}@media(min-width:360px) and (max-width:767px){html body #ec-instantsite #ug-kib.key-info-bar,html body #ug-kib.key-info-bar{height:41px!important;overflow:hidden!important}}
+
+/* 12/17/26 River/paddle category dropped: hide it from the category menus */
+.sms-cat>li:has(>a[href*="/products/river-sports"]),.navigation-menu__list li:has(>a[href*="/products/river-sports"]){display:none!important}
