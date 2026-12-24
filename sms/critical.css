@@ -1359,3 +1359,4 @@ html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis a{color:#ff8a52!im
 html body #ec-instantsite .footer-wrapper .sms-ft-q{margin-top:28px;gap:10px 16px}
 @media(max-width:1100px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr;gap:14px}html body #ec-instantsite .footer-wrapper .sms-ft-shop{padding:22px 20px}html body #ec-instantsite .footer-wrapper .sms-ft-c .sms-ft-col{padding-top:22px;margin-top:10px}html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis{text-align:left!important}}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis.cms-fam{margin:10px 0 0!important;padding-top:0!important;border-top:0!important}
