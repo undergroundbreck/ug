@@ -1360,14 +1360,30 @@ html body #ec-instantsite .footer-wrapper .sms-ft-q{margin-top:28px;gap:10px 16p
 @media(max-width:1100px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr;gap:14px}html body #ec-instantsite .footer-wrapper .sms-ft-shop{padding:22px 20px}html body #ec-instantsite .footer-wrapper .sms-ft-c .sms-ft-col{padding-top:22px;margin-top:10px}html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis{text-align:left!important}}
 html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis.cms-fam{margin:10px 0 0!important;padding-top:0!important;border-top:0!important}
-/* 12/24/26 phone homepage hero: copy up top, skiers clear below the buttons */
+/* 12/24/26 phone heroes, homepage and inner pages: copy up top, skiers clear below the buttons */
 @media (max-width:760px){
-html body .sms-hero:not(.sms-hero--page){background-position:43% 50%!important}
-html body .sms-hero:not(.sms-hero--page)::before{background:linear-gradient(180deg,rgba(8,10,12,.6) 0%,rgba(8,10,12,.38) 48%,rgba(8,10,12,0) 68%)}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__inner{min-height:600px;align-items:flex-start;padding-top:32px}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__eyebrow{margin-bottom:12px}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__title{margin-bottom:12px}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__sub{margin-bottom:22px}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__ctas{flex-wrap:nowrap;gap:10px}
-html body .sms-hero:not(.sms-hero--page) .sms-hero__btn{padding:15px 14px!important;font-size:13px!important;letter-spacing:.04em!important;gap:8px;white-space:nowrap!important}
+html body .sms-hero{background-position:43% 50%!important}
+html body .sms-hero::before{background:linear-gradient(180deg,rgba(8,10,12,.6) 0%,rgba(8,10,12,.38) 48%,rgba(8,10,12,0) 68%)}
+html body .sms-hero .sms-hero__inner{min-height:600px;align-items:flex-start;padding-top:32px}
+html body .sms-hero .sms-hero__eyebrow{margin-bottom:12px}
+html body .sms-hero--page .sms-hero__eyebrow{font-size:13px;letter-spacing:.14em}
+html body .sms-hero .sms-hero__title{margin-bottom:12px}
+html body .sms-hero .sms-hero__sub{margin-bottom:22px}
+html body .sms-hero .sms-hero__ctas{flex-wrap:nowrap;gap:10px}
+html body .sms-hero.sms-hero .sms-hero__ctas .sms-hero__btn.sms-hero__btn{padding:15px 14px!important;font-size:13px!important;letter-spacing:.04em!important;gap:8px;white-space:nowrap!important}
 }
+@media (max-width:400px){html body .sms-hero.sms-hero--page .sms-hero__ctas .sms-hero__btn.sms-hero__btn{padding:15px 11px!important;font-size:12px!important;letter-spacing:.02em!important}}
+/* laptop heroes: photo runs wider so the skiers sit right of the buttons */
+@media (min-width:761px){html body .sms-hero{background-size:max(145vw,1250px) auto!important;background-position:0 82%!important}}
+/* 12/24/26 phone menu: Run Club leads Explore, last link clears the browser toolbar, space between the two shops */
+@media (max-width:1199px){
+html body .mobile-site-menu__content{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
+html body .mobile-site-menu__content .navigation-menu__list{display:flex!important;flex-direction:column!important;gap:0!important}
+html body .mobile-site-menu__content .navigation-menu__item{flex:0 0 auto!important}
+html body .mobile-site-menu__content .navigation-menu__list>*:has(a[href$="/run-club"]){order:-4}
+html body .mobile-site-menu__content .navigation-menu__list>*:has(a[href$="/rentals-and-demos"]){order:-3}
+html body .mobile-site-menu__content .navigation-menu__list>*:has(a[href$="/ski-service"]){order:-2}
+html body .mobile-site-menu__content .navigation-menu__list>*:has(a[href$="/salida-beta"]){order:-1}
+html body .sms-mm__f .sms-mm__btns+b{margin-top:24px!important}
+}
+@media (min-width:761px) and (max-width:1199px){html body .sms-hero .sms-hero__inner{align-items:flex-start!important;padding-top:48px!important}}
