@@ -1360,3 +1360,14 @@ html body #ec-instantsite .footer-wrapper .sms-ft-q{margin-top:28px;gap:10px 16p
 @media(max-width:1100px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr;gap:14px}html body #ec-instantsite .footer-wrapper .sms-ft-shop{padding:22px 20px}html body #ec-instantsite .footer-wrapper .sms-ft-c .sms-ft-col{padding-top:22px;margin-top:10px}html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis{text-align:left!important}}
 html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis.cms-fam{margin:10px 0 0!important;padding-top:0!important;border-top:0!important}
+/* 12/24/26 phone homepage hero: copy up top, skiers clear below the buttons */
+@media (max-width:760px){
+html body .sms-hero:not(.sms-hero--page){background-position:43% 50%!important}
+html body .sms-hero:not(.sms-hero--page)::before{background:linear-gradient(180deg,rgba(8,10,12,.6) 0%,rgba(8,10,12,.38) 48%,rgba(8,10,12,0) 68%)}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__inner{min-height:600px;align-items:flex-start;padding-top:32px}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__eyebrow{margin-bottom:12px}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__title{margin-bottom:12px}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__sub{margin-bottom:22px}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__ctas{flex-wrap:nowrap;gap:10px}
+html body .sms-hero:not(.sms-hero--page) .sms-hero__btn{padding:15px 14px!important;font-size:13px!important;letter-spacing:.04em!important;gap:8px;white-space:nowrap!important}
+}
