@@ -1336,3 +1336,26 @@ body:has(#tile-gdpr-banner) .sms-sb{bottom:60px!important}
 /* 12/17/26 River/paddle category dropped: hide it from the category menus */
 .sms-cat>li:has(>a[href*="/products/river-sports"]),.navigation-menu__list li:has(>a[href*="/products/river-sports"]){display:none!important}
 .sms-activity-tile[href*="/products/river-sports"]{display:none!important}
+
+/* 12/23/26 category intro text is centered on the page (it sat on the left on wide screens) */
+#ec-instantsite .ec-store__category-page:not(.ec-store__category-page--0) .grid__description{width:100%!important;margin:56px auto 0!important;align-self:center;box-sizing:border-box}
+#ec-instantsite .ec-store__category-page:not(.ec-store__category-page--0) .grid__description h2{text-align:center!important;margin:0 0 12px!important}
+#ec-instantsite .ec-store__category-page:not(.ec-store__category-page--0) .grid__description p{text-align:center!important;text-wrap:pretty}
+
+/* 12/23/26 footer: one card per shop, then links */
+html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1.2fr 1.2fr .85fr 1.05fr;gap:20px 28px;align-items:stretch}
+html body #ec-instantsite .footer-wrapper .sms-ft-shop{background:#151517;border:1px solid #262629;border-top:2px solid #e8622c;padding:26px;display:flex;flex-direction:column;box-sizing:border-box}
+html body #ec-instantsite .footer-wrapper .sms-ft-lg{display:block;margin:0 0 18px}
+html body #ec-instantsite .footer-wrapper .sms-ft-lg img{height:48px!important;width:auto!important;display:block}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-ad{color:#e6e4df!important;margin:0 0 8px!important}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-ph{font-weight:700;font-size:16px;margin:0 0 18px}
+html body #ec-instantsite .footer-wrapper .sms-ft-shop .sms-ft-h{border-top:1px solid #2a2a2e;border-bottom:1px solid #2a2a2e;padding:12px 0!important;margin:0 0 18px!important}
+html body #ec-instantsite .footer-wrapper .sms-ft-shop .sms-ft-h span{color:#b4b2ad!important}
+html body #ec-instantsite .footer-wrapper .sms-ft-shop .sms-ft-h b{white-space:nowrap}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-dir{font:700 12px/1.3 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:auto}
+html body #ec-instantsite .footer-wrapper .sms-ft-c .sms-ft-col{border-top:2px solid #e8622c;padding:26px 0 0 4px}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis{text-align:center!important;margin:36px 0 0!important;text-wrap:balance}
+html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis a{color:#ff8a52!important;font-weight:700}
+html body #ec-instantsite .footer-wrapper .sms-ft-q{margin-top:28px;gap:10px 16px}
+@media(max-width:1100px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){html body #ec-instantsite .footer-wrapper .sms-ft-c{grid-template-columns:1fr;gap:14px}html body #ec-instantsite .footer-wrapper .sms-ft-shop{padding:22px 20px}html body #ec-instantsite .footer-wrapper .sms-ft-c .sms-ft-col{padding-top:22px;margin-top:10px}html body #ec-instantsite .footer-wrapper .sms-ft .sms-ft-sis{text-align:left!important}}
