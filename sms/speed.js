@@ -483,3 +483,6 @@ if(ph&&s&&s.classList.contains("on"))sh=s.offsetHeight;
 D.querySelectorAll('[class*="kl-teaser-"]').forEach(function(t){var d=ch?"none":"";if(t.style.display!==d)t.style.display=d;var b=ph&&sh?sh+"px":"0px";if(t.style.bottom!==b&&(ph||t.__fpb)){t.__fpb=1;t.style.bottom=b}})}
 function go(){try{words();banner();bars()}catch(e){}}
 go();if(D.readyState==="loading")D.addEventListener("DOMContentLoaded",go);setInterval(go,700);addEventListener("scroll",function(){clearTimeout(window.__fpS);window.__fpS=setTimeout(go,80)},{passive:!0});addEventListener("resize",go)})();
+
+/* 12/27/26 option tap fix: on some phones Ecwid renders the first size as checked before its state catches up, so tapping it did nothing and Add to Bag said "Please specify your options". Tapping a checked size now re-selects it. */
+!function(){if(window.__optFix)return;window.__optFix=1;document.addEventListener("pointerdown",function(e){var l=e.target.closest&&e.target.closest(".details-product-option .form-control__inline-label");if(!l)return;var r=l.parentElement.querySelector("input[type=radio]");if(r&&r.checked&&!r.disabled)r.checked=false},true);var s=document.createElement("style");s.textContent=".details-product-option .form-control__radio:checked~.form-control__inline-label label{pointer-events:auto!important}";(document.head||document.documentElement).appendChild(s)}();
