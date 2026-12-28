@@ -1,0 +1,33 @@
+/* 12/28/26 speed: first-load preview for product and category pages on phones (SMS and UG). Lightspeed sends the finished page hidden (#static-html), then deletes it and rebuilds it by script, so slow phones saw a blank area for seconds. The one-line watcher in each site's head code keeps a copy (window.__st); this shows the same photo, name and price right away, outside the Lightspeed app, and removes itself once the live version has painted. To turn off: remove the pv.js line from the head code, or empty this file. */
+!function(){if(window.__pv)return;window.__pv=1;function go(){try{
+var D=document,W=window,U=/underground/.test(location.hostname),S=W.__st||D.getElementById("static-html"),T=D.getElementById("ecwid-products");
+if(!S||!T||innerWidth>600||T.querySelector(".ec-store"))return;
+var P=S.querySelector(".ec-store__product-page"),C=S.querySelector(".ec-store__category-page");
+function tx(r,s){var e=r.querySelector(s);return e?e.textContent.trim():""}
+function mk(t,c,s){var e=D.createElement(t);e.className=c;if(s)e.textContent=s;return e}
+function im(o,hi){if(!o)return null;var i=mk("img","");i.alt="";i.decoding="async";if(hi)i.fetchPriority="high";i.src=o.getAttribute("src");return i}
+var b=mk("div","sms-pv"+(U?" is-ug":"")),live;
+if(P){var o=P.querySelector(".details-gallery__picture"),g=im(o,1),n=tx(P,".product-details__product-title");if(!g||!n)return;
+ var f=mk("div","sms-pv__f"),R=(+o.getAttribute("width")||1)/(+o.getAttribute("height")||1);if(U)g.style.cssText="width:min(100%,calc(42vh*"+R+"));aspect-ratio:"+R;f.appendChild(g);b.appendChild(f);b.appendChild(mk("div","sms-pv__t",n));
+ var pr=tx(P,".details-product-price__value");if(pr)b.appendChild(mk("div","sms-pv__p",pr));
+ live=function(){var e=T.querySelector(".product-details__product-title"),k=T.querySelector(".details-gallery__thumb-bg--visible,.details-gallery__picture");return e&&k&&k.getBoundingClientRect().width>50}
+}else if(C){var G=C.querySelectorAll(".grid-product");if(G.length<2||/^\/products(\/sale)?\/?$/.test(location.pathname))return;
+ b.appendChild(mk("div","sms-pv__h",tx(C,".page-title__name")));
+ var bc=C.querySelector(".ec-breadcrumbs");if(bc)b.appendChild(mk("div","sms-pv__b",[].map.call(bc.querySelectorAll("a"),function(a){return a.textContent}).join("  /  ")));
+ var K=C.querySelectorAll(".grid-category__title"),ds=U&&C.querySelector(".grid__description-inner");
+ if(ds){var d=mk("div","sms-pv__d");d.innerHTML=ds.innerHTML;b.appendChild(d)}
+ b.appendChild(mk("div","sms-pv__s"));
+ if(K.length&&!U){var r=mk("div","sms-pv__k");[].slice.call(K,0,14).forEach(function(x){r.appendChild(mk("span","",x.textContent.trim()))});b.appendChild(r)}
+ if(!(U&&K.length)){var w=mk("div","sms-pv__g");[].slice.call(G,0,4).forEach(function(x,i){var a=mk("a","sms-pv__c"),l=x.querySelector("a[href]"),m=im(x.querySelector(".grid-product__picture"),i<2);if(l)a.href=l.href;var q=mk("div","sms-pv__f"),p=mk("div","sms-pv__p",tx(x,".grid-product__price-value")),t=mk("div","sms-pv__n",tx(x,".grid-product__title-inner"));if(m)q.appendChild(m);a.appendChild(q);a.appendChild(U?t:p);a.appendChild(U?p:t);w.appendChild(a)});b.appendChild(w)}
+ live=function(){if(U&&K.length&&!T.querySelector(".page-title__name"))return!1;var k=T.querySelector(".grid-product__picture");return k&&k.complete&&k.naturalWidth&&+getComputedStyle(k.closest(".grid-product__image-wrap")||k).opacity>.9&&+getComputedStyle(k).opacity>.9||U&&K.length&&T.querySelector(".grid-category__title")}
+}else return;
+b.setAttribute("aria-hidden","true");
+var st=mk("style","");st.textContent=".sms-pv{position:absolute;left:0;right:0;z-index:3;box-sizing:border-box;padding:0 28px;overflow:hidden;font:400 16px/1.65 Inter,system-ui,'Segoe UI',Roboto,Arial,sans-serif;color:#191919}.sms-pv *{box-sizing:border-box}.sms-pv__f{background:#fff;width:100%}.sms-pv__f img{width:100%;height:100%;object-fit:contain;display:block}.sms-pv>.sms-pv__f{margin-top:20px;height:42vh;display:flex;align-items:center;justify-content:center;overflow:hidden}.sms-pv>.sms-pv__f img{height:auto;aspect-ratio:1;flex:none}.sms-pv__t,.sms-pv__h,.sms-pv__d h2,.sms-pv__d h3{font-family:'Bebas Neue',Oswald,Impact,sans-serif;font-weight:400;text-transform:uppercase}.sms-pv__t{font-size:22px;line-height:24.2px;margin:30px 48px 0 0}.sms-pv>.sms-pv__p{font-size:22px;font-weight:700;line-height:26px;margin-top:23px}.sms-pv__h{font-size:28px;line-height:31px;margin-top:-1px}.sms-pv__b{white-space:pre-wrap;font-size:16px;line-height:28px;margin-top:5px;opacity:.6}.sms-pv__s{height:45px}.sms-pv__k{display:flex;flex-wrap:wrap;gap:7.6px 8px;margin:0 0 68px}.sms-pv__k span{font:700 12px/40px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;background:#fff;border:1px solid #0b0b0b;padding:0 18px}.sms-pv__g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.sms-pv__c{color:inherit;text-decoration:none}.sms-pv__c .sms-pv__f{aspect-ratio:1}.sms-pv__c .sms-pv__f img{padding:10.7%}.sms-pv__c .sms-pv__p{font-size:22px;font-weight:700;margin-top:64px;line-height:33px}.sms-pv__n{font-size:14px;font-weight:600;line-height:18.2px}"
++".is-ug.sms-pv{font-family:UGInter,Inter,system-ui,'Segoe UI',Roboto,Arial,sans-serif}.is-ug.sms-pv>.sms-pv__f{margin-top:0;height:auto;background:none}.is-ug .sms-pv__t{line-height:20.9px;letter-spacing:.02em;margin-top:8px}.is-ug .sms-pv__h{line-height:26.6px;letter-spacing:.02em;margin-top:0}.is-ug .sms-pv__d{padding:20px 0 10px}.sms-pv__d h2,.sms-pv__d h3{margin:0 0 5px;letter-spacing:.02em}.sms-pv__d h2{font-size:26px;line-height:24.7px}.sms-pv__d h3{font-size:22px;line-height:20.9px}.sms-pv__d p{margin:0 0 20px}.sms-pv__d p+p{margin-top:-10px}.sms-pv__d>:last-child{margin-bottom:0!important}.is-ug .sms-pv__s{height:32px}.is-ug .sms-pv__c .sms-pv__f{aspect-ratio:3/4}.is-ug .sms-pv__c .sms-pv__f img{padding:30px 4% 4%}.is-ug .sms-pv__n{margin-top:64px}.is-ug .sms-pv__c .sms-pv__p{margin-top:0}";
+D.head.appendChild(st);b.style.background="#fafafa";
+D.body.appendChild(b);var t0=Date.now(),ok=0;
+function pos(){var r=T.getBoundingClientRect(),z=D.getElementById("tile-product-details")||T.parentNode,q=z.getBoundingClientRect();b.style.top=r.top+W.scrollY+"px";b.style.height=Math.max(300,q.bottom-r.top)+"px"}
+function end(){b.remove();st.remove()}
+!function tick(){if(!T.isConnected)T=D.getElementById("ecwid-products")||T;if(ok||live()||Date.now()-t0>15e3){if(ok++>1)return end()}else pos();requestAnimationFrame(tick)}()
+}catch(e){}}
+var n=0;!function w(){if(document.getElementById("ecwid-products"))return go();if(document.readyState!=="complete"&&n++<400)setTimeout(w,50)}()}();
